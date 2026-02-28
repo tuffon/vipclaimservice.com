@@ -1,0 +1,208 @@
+/* -- Alert Bar (GLOB-05)
+   Rendered by vip_render_alert_bar() when vip_alert_enabled option is true.
+   Appears above the GP header via generate_before_header at priority 10.
+   Dismissed via JS in global-components.js.
+   -------------------------------------------------------------------- */
+
+.vip-alert {
+    background-color: #1C3A5F;
+    color: var(--color-text-light);
+    width: 100%;
+    padding: var(--space-2) 0;
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    line-height: var(--leading-normal);
+    border-bottom: 2px solid var(--color-gold);
+}
+
+.vip-alert__inner {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.vip-alert__message {
+    flex: 1;
+}
+
+.vip-alert__message a {
+    color: var(--color-gold-on-dark);
+    text-decoration: underline;
+}
+
+.vip-alert__close {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    color: var(--color-text-light);
+    border-radius: var(--radius-sm);
+    padding: var(--space-1) var(--space-3);
+    cursor: pointer;
+    font-size: var(--text-lg);
+    line-height: 1;
+    flex-shrink: 0;
+    transition: background-color var(--transition-fast);
+}
+
+.vip-alert__close:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* -- Trust Bar (GLOB-04)
+   Rendered by vip_render_trust_bar() via generate_after_header at priority 7.
+   Appears below header, above page content. Not sticky - scrolls with page.
+   Placeholder text visible now; logos/real data added in Phase 6.
+   -------------------------------------------------------------------- */
+
+.vip-trust-bar {
+    background-color: var(--color-charcoal-dark);
+    color: var(--color-text-light-muted);
+    padding: var(--space-2) 0;
+    font-family: var(--font-body);
+    font-size: var(--text-xs);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.vip-trust-bar__inner {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-4);
+    justify-content: center;
+}
+
+@media (min-width: 768px) {
+    .vip-trust-bar__inner {
+        justify-content: flex-start;
+    }
+}
+
+.vip-trust-bar__item {
+    display: inline-flex;
+    align-items: center;
+}
+
+.vip-trust-bar__sep {
+    display: none;
+}
+
+@media (min-width: 640px) {
+    .vip-trust-bar__sep {
+        display: inline-block;
+        width: 1px;
+        height: 0.75em;
+        background-color: rgba(255, 255, 255, 0.20);
+    }
+}
+
+/* -- Nav: CTA Button (GLOB-01)
+   Applied to a Primary Navigation menu item with CSS class "vip-nav-cta".
+   GP renders the menu item as <li class="menu-item vip-nav-cta">.
+   The > a selector targets the direct anchor child.
+   -------------------------------------------------------------------- */
+
+.vip-nav-cta > a,
+.vip-nav-cta > a:visited {
+    background-color: var(--color-gold) !important;
+    color: var(--color-charcoal) !important;
+    border-radius: var(--radius-md);
+    padding: var(--space-2) var(--space-5) !important;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: var(--text-sm);
+    letter-spacing: 0.03em;
+    display: inline-block;
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.vip-nav-cta > a:hover,
+.vip-nav-cta > a:focus {
+    background-color: var(--color-gold-hover) !important;
+    color: var(--color-charcoal) !important;
+}
+
+/* -- Nav: Phone Number (GLOB-02)
+   Applied to a Primary Navigation menu item with CSS class "vip-nav-phone".
+   On mobile (tap-to-call), the anchor href="tel:+1XXXXXXXXXX" makes it functional.
+   -------------------------------------------------------------------- */
+
+.vip-nav-phone > a,
+.vip-nav-phone > a:visited {
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--color-text-primary) !important;
+}
+
+.vip-nav-phone > a:hover {
+    color: var(--color-gold) !important;
+}
+
+@media (max-width: 767px) {
+    .vip-nav-phone > a,
+    .vip-nav-phone > a:visited {
+        color: var(--color-gold) !important;
+        font-weight: 600;
+    }
+}
+
+/* -- Footer (GLOB-03)
+   Overrides GP's .site-footer to apply dark charcoal theme.
+   Footer column count (3) configured in Customizer -> Layout -> Footer -> Footer Widgets.
+   GP renders widget areas inside .footer-widgets wrapper.
+   -------------------------------------------------------------------- */
+
+.site-footer {
+    background-color: var(--color-bg-charcoal);
+    color: var(--color-text-light-muted);
+    padding: var(--space-16) 0 var(--space-8);
+}
+
+.site-footer a,
+.site-footer a:visited {
+    color: var(--color-gold-on-dark);
+}
+
+.site-footer a:hover {
+    color: var(--color-text-light);
+    text-decoration: underline;
+}
+
+.footer-widgets .widget-title {
+    color: var(--color-text-light);
+    font-family: var(--font-heading);
+    font-size: var(--text-base);
+    font-weight: 700;
+    margin-bottom: var(--space-4);
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.footer-widgets .widget {
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    line-height: var(--leading-relaxed);
+}
+
+.footer-widgets .menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-widgets .menu li {
+    margin-bottom: var(--space-2);
+}
+
+/* -- Footer: Bottom Bar
+   GP's .footer-bar renders inside .site-footer when a footer bar widget area is active.
+   -------------------------------------------------------------------- */
+
+.site-footer .footer-bar {
+    border-top: 1px solid rgba(255, 255, 255, 0.10);
+    margin-top: var(--space-12);
+    padding-top: var(--space-6);
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+    text-align: center;
+}
