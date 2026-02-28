@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 add_action( 'init', 'vip_seed_content', 100 );
 
 function vip_seed_content() {
-    if ( '1.0' === get_option( 'vip_content_seeded' ) ) {
+    if ( '2.0' === get_option( 'vip_content_seeded' ) ) {
         return;
     }
 
@@ -122,6 +122,32 @@ function vip_seed_content() {
         );
     }
 
+    // ── Phase 5: Interior Pages ────────────────────────────────────────────────
+    $interior_pages = array(
+        array( 'slug' => 'about',        'title' => 'About' ),
+        array( 'slug' => 'services',     'title' => 'Services' ),
+        array( 'slug' => 'our-process',  'title' => 'Our Process' ),
+        array( 'slug' => 'testimonials', 'title' => 'Testimonials' ),
+        array( 'slug' => 'faq',          'title' => 'FAQ' ),
+        array( 'slug' => 'areas-served', 'title' => 'Areas Served' ),
+        array( 'slug' => 'contact',      'title' => 'Contact' ),
+    );
+
+    foreach ( $interior_pages as $page ) {
+        if ( get_page_by_path( $page['slug'] ) ) {
+            continue;
+        }
+        wp_insert_post(
+            array(
+                'post_title'   => $page['title'],
+                'post_name'    => $page['slug'],
+                'post_status'  => 'publish',
+                'post_type'    => 'page',
+                'post_content' => 'Placeholder — content rendered by page template.',
+            )
+        );
+    }
+
     $home_page = get_page_by_path( 'home' );
     if ( $home_page ) {
         $home_id = (int) $home_page->ID;
@@ -161,5 +187,5 @@ function vip_seed_content() {
     update_option( 'permalink_structure', '/blog/%postname%/' );
     flush_rewrite_rules( true );
 
-    update_option( 'vip_content_seeded', '1.0' );
+    update_option( 'vip_content_seeded', '2.0' );
 }
