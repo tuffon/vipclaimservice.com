@@ -31,8 +31,8 @@ Eight sequential phases build a WordPress marketing site from local environment 
 **Plans**: TBD (~2 plans)
 
 Plans:
-- [ ] 01-01: LocalWP + WordPress installation + GeneratePress parent + Git initialization
-- [ ] 01-02: Child theme scaffold + design system CSS custom properties + typography + asset pipeline
+- [ ] 01-01: Child theme scaffold + environment bootstrap (LocalWP checkpoint)
+- [ ] 01-02: Design system CSS custom properties + typography + enqueue pipeline
 
 ---
 
