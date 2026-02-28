@@ -71,9 +71,9 @@ Plans:
 **Plans**: TBD (~3 plans)
 
 Plans:
-- [ ] 03-01: Service CPT registration + URL structure + taxonomy (with_front=false, has_archive=false)
-- [ ] 03-02: Single service template — all sections wired to CPT data
-- [ ] 03-03: Blog archive + single post template + category archives
+- [ ] 03-01: CPT + taxonomy + idempotent seeder (6 posts, terms, categories, blog page, permalink config)
+- [ ] 03-02: Single service template (single-vip_service.php) + testimonial meta box
+- [ ] 03-03: Blog archive (home.php) + category/tag archive (archive.php) + Phase 3 verification
 
 ---
 
@@ -195,7 +195,7 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Dev Environment & Theme Foundation | 2/2 | Complete | 2026-02-28 |
 | 2. Global Components | 0/3 | Planned | — |
-| 3. Content Architecture & CPT | 0/3 | Not started | — |
+| 3. Content Architecture & CPT | 0/3 | Planned | — |
 | 4. Modular Section Library | 0/3 | Not started | — |
 | 5. Core Page Templates | 0/3 | Not started | — |
 | 6. Trust & Conversion Implementation | 0/4 | Not started | — |
