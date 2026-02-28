@@ -9,8 +9,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 get_header();
+?>
 
-// SECT-01 — Hero
+<div <?php generate_do_attr( 'content' ); ?>>
+	<main <?php generate_do_attr( 'main' ); ?>>
+
+		<?php
+		// SECT-01 — Hero
 get_template_part(
 	'template-parts/sections/hero',
 	null,
@@ -126,4 +131,8 @@ get_template_part(
 	)
 );
 
+	</main>
+</div>
+
+<?php
 get_footer();

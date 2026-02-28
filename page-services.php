@@ -11,6 +11,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 get_header();
 ?>
 
+<div <?php generate_do_attr( 'content' ); ?>>
+	<main <?php generate_do_attr( 'main' ); ?>>
+
 <div class="vip-page-single">
 
 	<div class="vip-page-header">
@@ -48,6 +51,9 @@ get_header();
 	?>
 
 </div><!-- .vip-page-single -->
+
+	</main>
+</div>
 
 <?php
 get_footer();

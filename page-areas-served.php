@@ -9,10 +9,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 get_header();
+?>
 
-while ( have_posts() ) :
-	the_post();
-	?>
+<div <?php generate_do_attr( 'content' ); ?>>
+	<main <?php generate_do_attr( 'main' ); ?>>
+
+		<?php while ( have_posts() ) : the_post(); ?>
 
 	<div class="vip-page-single">
 
@@ -40,7 +42,12 @@ while ( have_posts() ) :
 
 	</div><!-- .vip-page-single -->
 
-	<?php
-endwhile;
+		<?php
+		endwhile;
+		?>
 
+	</main>
+</div>
+
+<?php
 get_footer();
