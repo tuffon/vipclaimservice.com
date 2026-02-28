@@ -1,0 +1,19 @@
+/*
+ Theme Name:   VIP Claim Service Child
+ Theme URI:    https://vipclaimservice.com
+ Description:  Child theme for VIP Claim Service — built on GeneratePress. Design system via CSS custom properties. No page builder dependency.
+ Author:        VIP Claim Service
+ Template:     generatepress
+ Version:      1.0.0
+ License:      GNU General Public License v2 or later
+ License URI:  http://www.gnu.org/licenses/gpl-2.0.html
+ Text Domain:  vip-child
+*/
+
+/*
+ * Base styles are handled by the GeneratePress parent theme.
+ * Theme-specific styles are enqueued via functions.php:
+ *   - assets/css/design-system.css  — color tokens, spacing, layout
+ *   - assets/css/typography.css     — font pairing, type scale
+ * This file intentionally minimal — do not add styles here.
+ */
