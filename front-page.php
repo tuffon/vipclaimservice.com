@@ -130,6 +130,7 @@ get_template_part(
 		'count'    => 3,
 	)
 );
+?>
 
 	</main>
 </div>
