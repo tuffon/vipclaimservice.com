@@ -22,6 +22,7 @@ require_once get_stylesheet_directory() . '/inc/admin-settings.php';
 // -- Phase 3+ Module Includes ------------------------------------------------
 require_once get_stylesheet_directory() . '/inc/cpt-services.php';
 require_once get_stylesheet_directory() . '/inc/data-seed.php';
+require_once get_stylesheet_directory() . '/inc/meta-service.php';
 
 /**
  * Enqueue parent and child stylesheets.
