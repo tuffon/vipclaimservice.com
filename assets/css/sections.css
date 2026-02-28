@@ -1,0 +1,732 @@
+/*
+ * VIP Claim Service - Section Library
+ * Styles for all 12 reusable section template parts (SECT-01 through SECT-12).
+ * All values reference design-system.css custom properties — no hardcoded colours.
+ * Enqueued after vip-global-components; child-style depends on vip-sections.
+ * No !important used here.
+ */
+
+
+/* =============================================
+   SHARED BUTTON STYLES
+   Used by hero, CTA banner, and any section needing a gold CTA.
+   ============================================= */
+
+.vip-btn {
+    display: inline-block;
+    padding: var(--space-3) var(--space-6);
+    border-radius: var(--radius-md);
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: var(--text-base);
+    line-height: var(--leading-tight);
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+    border: none;
+}
+
+.vip-btn--gold {
+    background-color: var(--color-gold);
+    color: var(--color-charcoal);
+}
+
+.vip-btn--gold:hover,
+.vip-btn--gold:focus {
+    background-color: var(--color-gold-hover);
+    color: var(--color-charcoal);
+    text-decoration: none;
+}
+
+
+/* =============================================
+   SECT-01: HERO
+   Full-width dark band with headline + CTA.
+   ============================================= */
+
+.vip-section-hero {
+    position: relative;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    padding-top: var(--section-py-sm);
+    padding-bottom: var(--section-py-sm);
+}
+
+@media (min-width: 768px) {
+    .vip-section-hero {
+        padding-top: var(--section-py);
+        padding-bottom: var(--section-py);
+    }
+}
+
+.vip-section-hero__inner {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    text-align: center;
+}
+
+.vip-section-hero__headline {
+    font-family: var(--font-heading);
+    font-size: var(--text-3xl);
+    font-weight: 700;
+    color: var(--color-text-light);
+    line-height: var(--leading-tight);
+    margin-bottom: var(--space-6);
+}
+
+@media (min-width: 768px) {
+    .vip-section-hero__headline {
+        font-size: var(--text-5xl);
+    }
+}
+
+.vip-section-hero__sub {
+    font-size: var(--text-lg);
+    color: var(--color-text-light-muted);
+    line-height: var(--leading-relaxed);
+    max-width: 640px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: var(--space-8);
+}
+
+@media (min-width: 768px) {
+    .vip-section-hero__sub {
+        font-size: var(--text-xl);
+    }
+}
+
+.vip-section-hero__cta {
+    font-size: var(--text-lg);
+    padding: var(--space-4) var(--space-8);
+}
+
+
+/* =============================================
+   SECT-02: VALUE PROP
+   Centered narrow column on warm background.
+   ============================================= */
+
+.vip-section-value-prop .vip-section-heading {
+    text-align: center;
+    margin-bottom: var(--space-6);
+}
+
+.vip-section-value-prop__body {
+    font-size: var(--text-lg);
+    line-height: var(--leading-relaxed);
+    color: var(--color-text-secondary);
+    text-align: center;
+}
+
+
+/* =============================================
+   SECT-03: SERVICES GRID
+   Auto-queried vip_service CPT cards.
+   ============================================= */
+
+.vip-section-services-grid .vip-section-heading {
+    text-align: center;
+    margin-bottom: var(--space-10);
+}
+
+.vip-services-grid__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+}
+
+@media (min-width: 640px) {
+    .vip-services-grid__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .vip-services-grid__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.vip-service-card {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+    background-color: var(--color-bg-white);
+    transition: box-shadow var(--transition-base);
+    display: flex;
+    flex-direction: column;
+}
+
+.vip-service-card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.vip-service-card__title {
+    font-family: var(--font-heading);
+    font-size: var(--text-xl);
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-4);
+    line-height: var(--leading-snug);
+}
+
+.vip-service-card__excerpt {
+    font-size: var(--text-base);
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+    flex: 1;
+    margin-bottom: var(--space-4);
+}
+
+.vip-service-card__link {
+    color: var(--color-gold);
+    font-weight: 600;
+    font-size: var(--text-sm);
+    text-decoration: none;
+    margin-top: auto;
+}
+
+.vip-service-card__link:hover {
+    text-decoration: underline;
+}
+
+
+/* =============================================
+   SECT-04: PROCESS STEPS
+   Numbered ordered list from $args['steps'].
+   ============================================= */
+
+.vip-section-process .vip-section-heading {
+    text-align: center;
+    margin-bottom: var(--space-10);
+}
+
+.vip-process-steps {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    counter-reset: vip-step;
+}
+
+.vip-process-steps__step {
+    display: flex;
+    gap: var(--space-6);
+    padding: var(--space-6) 0;
+    border-bottom: 1px solid var(--color-border);
+    align-items: flex-start;
+}
+
+.vip-process-steps__step:last-child {
+    border-bottom: none;
+}
+
+.vip-process-steps__num {
+    flex-shrink: 0;
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: var(--color-gold);
+    color: var(--color-charcoal);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-body);
+    font-size: var(--text-lg);
+    font-weight: 700;
+    line-height: 1;
+}
+
+.vip-process-steps__content {
+    flex: 1;
+}
+
+.vip-process-steps__content h3 {
+    font-family: var(--font-heading);
+    font-size: var(--text-xl);
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-2);
+    line-height: var(--leading-snug);
+}
+
+.vip-process-steps__content p {
+    font-size: var(--text-base);
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+    margin: 0;
+}
+
+
+/* =============================================
+   SECT-05: TESTIMONIALS BLOCK
+   Blockquote cards with gold quote mark.
+   ============================================= */
+
+.vip-section-testimonials .vip-section-heading {
+    text-align: center;
+    margin-bottom: var(--space-10);
+}
+
+.vip-testimonials-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+    .vip-testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .vip-testimonials-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.vip-testimonial-card {
+    background-color: var(--color-bg-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-8) var(--space-6) var(--space-6);
+    position: relative;
+    margin: 0;
+}
+
+.vip-testimonial-card::before {
+    content: '\201C';
+    font-family: var(--font-heading);
+    font-size: 5rem;
+    color: var(--color-gold);
+    position: absolute;
+    top: var(--space-2);
+    left: var(--space-4);
+    line-height: 1;
+    aria-hidden: true;
+}
+
+.vip-testimonial-card__quote {
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: var(--text-base);
+    color: var(--color-text-primary);
+    line-height: var(--leading-relaxed);
+    margin-bottom: var(--space-4);
+    padding-top: var(--space-8);
+}
+
+.vip-testimonial-card__attr {
+    font-family: var(--font-body);
+    font-style: normal;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+    display: block;
+}
+
+.vip-testimonial-card__name {
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.vip-testimonial-card__meta {
+    display: block;
+    margin-top: var(--space-1);
+}
+
+
+/* =============================================
+   SECT-06: STATS BAR
+   Dark band with large numeric values.
+   ============================================= */
+
+.vip-section-stats-bar {
+    padding-top: var(--section-py-sm);
+    padding-bottom: var(--section-py-sm);
+}
+
+@media (min-width: 768px) {
+    .vip-section-stats-bar {
+        padding-top: var(--section-py);
+        padding-bottom: var(--section-py);
+    }
+}
+
+.vip-stats-bar {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+    .vip-stats-bar {
+        gap: var(--space-12);
+    }
+}
+
+.vip-stats-bar__item {
+    text-align: center;
+    flex: 0 1 auto;
+}
+
+@media (min-width: 768px) {
+    .vip-stats-bar__item + .vip-stats-bar__item {
+        padding-left: var(--space-12);
+        border-left: 1px solid rgba(255, 255, 255, 0.15);
+    }
+}
+
+.vip-stats-bar__value {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: var(--text-4xl);
+    font-weight: 700;
+    color: var(--color-gold-on-dark);
+    line-height: var(--leading-tight);
+    margin-bottom: var(--space-2);
+}
+
+.vip-stats-bar__label {
+    display: block;
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-text-light-muted);
+    line-height: var(--leading-normal);
+}
+
+
+/* =============================================
+   SECT-07: CTA BANNER
+   Dark band, centered, composable between sections.
+   ============================================= */
+
+.vip-section-cta-banner {
+    padding-top: var(--space-20);
+    padding-bottom: var(--space-20);
+}
+
+.vip-section-cta-banner__inner {
+    text-align: center;
+}
+
+.vip-section-cta-banner__headline {
+    font-family: var(--font-heading);
+    font-size: var(--text-3xl);
+    font-weight: 700;
+    color: var(--color-text-light);
+    line-height: var(--leading-tight);
+    margin-bottom: var(--space-4);
+}
+
+@media (min-width: 768px) {
+    .vip-section-cta-banner__headline {
+        font-size: var(--text-4xl);
+    }
+}
+
+.vip-section-cta-banner__subtext {
+    font-size: var(--text-lg);
+    color: var(--color-text-light-muted);
+    line-height: var(--leading-relaxed);
+    margin-bottom: var(--space-8);
+}
+
+
+/* =============================================
+   SECT-08: BLOG POSTS
+   Grid of 3 latest post cards.
+   ============================================= */
+
+.vip-section-blog-posts .vip-section-heading {
+    text-align: center;
+    margin-bottom: var(--space-10);
+}
+
+.vip-blog-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+}
+
+@media (min-width: 640px) {
+    .vip-blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .vip-blog-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+/* =============================================
+   SECT-09: CONTACT FORM
+   HubSpot embed container + microcopy.
+   ============================================= */
+
+.vip-section-contact-form .vip-section-heading {
+    text-align: center;
+    margin-bottom: var(--space-8);
+}
+
+.hs-embed-container {
+    min-height: 200px;
+    background-color: var(--color-bg-white);
+    border-radius: var(--radius-md);
+    padding: var(--space-4);
+}
+
+.vip-form-microcopy {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+    font-style: italic;
+    text-align: center;
+    margin-top: var(--space-4);
+}
+
+
+/* =============================================
+   SECT-10: FEE TRANSPARENCY
+   3-point explainer with gold left border.
+   ============================================= */
+
+.vip-section-fee-transparency .vip-section-heading {
+    text-align: center;
+    margin-bottom: var(--space-10);
+}
+
+.vip-fee-transparency__items {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.vip-fee-item {
+    border-left: 3px solid var(--color-border-gold);
+    padding-left: var(--space-6);
+}
+
+.vip-fee-item__title {
+    font-family: var(--font-heading);
+    font-size: var(--text-lg);
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-2);
+    line-height: var(--leading-snug);
+}
+
+.vip-fee-item__desc {
+    font-size: var(--text-base);
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+    margin: 0;
+}
+
+
+/* =============================================
+   SECT-11: OUTCOME CONTRAST
+   Before/after two-column layout.
+   ============================================= */
+
+.vip-section-outcome-contrast .vip-section-heading {
+    text-align: center;
+    margin-bottom: var(--space-10);
+}
+
+.vip-outcome-contrast__cols {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+    .vip-outcome-contrast__cols {
+        flex-direction: row;
+    }
+}
+
+.vip-outcome-contrast__before,
+.vip-outcome-contrast__after {
+    flex: 1;
+    border-radius: var(--radius-lg);
+    padding: var(--space-8);
+}
+
+.vip-outcome-contrast__before {
+    background-color: var(--color-bg-white);
+    border: 1px solid var(--color-border-gold);
+}
+
+.vip-outcome-contrast__before h3 {
+    font-family: var(--font-heading);
+    font-size: var(--text-xl);
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-4);
+    line-height: var(--leading-snug);
+}
+
+.vip-outcome-contrast__before .vip-outcome-contrast__body {
+    font-size: var(--text-base);
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+}
+
+.vip-outcome-contrast__after {
+    background-color: var(--color-charcoal);
+    color: var(--color-text-light);
+}
+
+.vip-outcome-contrast__after h3 {
+    font-family: var(--font-heading);
+    font-size: var(--text-xl);
+    font-weight: 700;
+    color: var(--color-gold-on-dark);
+    margin-bottom: var(--space-4);
+    line-height: var(--leading-snug);
+}
+
+.vip-outcome-contrast__after .vip-outcome-contrast__body {
+    font-size: var(--text-base);
+    color: var(--color-text-light-muted);
+    line-height: var(--leading-relaxed);
+}
+
+
+/* =============================================
+   SECT-12: RECOGNITION
+   Flex grid of award/recognition items.
+   (Renders nothing when $args['items'] is empty.)
+   ============================================= */
+
+.vip-section-recognition .vip-section-heading {
+    text-align: center;
+    margin-bottom: var(--space-10);
+}
+
+.vip-recognition-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-8);
+    justify-content: center;
+}
+
+.vip-recognition-item {
+    text-align: center;
+    flex: 0 1 200px;
+}
+
+.vip-recognition-item__type {
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-gold);
+    font-weight: 600;
+    margin-bottom: var(--space-2);
+    display: block;
+}
+
+.vip-recognition-item__title {
+    font-family: var(--font-heading);
+    font-size: var(--text-base);
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-1);
+    line-height: var(--leading-snug);
+}
+
+.vip-recognition-item__org {
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+    display: block;
+}
+
+.vip-recognition-item__year {
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+    display: block;
+    margin-top: var(--space-1);
+}
+
+
+/* =============================================
+   SHARED: SECTION HEADINGS
+   Used by all sections — serif, centered optional.
+   ============================================= */
+
+.vip-section-heading {
+    font-family: var(--font-heading);
+    font-size: var(--text-2xl);
+    font-weight: 700;
+    color: var(--color-text-primary);
+    line-height: var(--leading-snug);
+    margin-bottom: var(--space-6);
+}
+
+@media (min-width: 768px) {
+    .vip-section-heading {
+        font-size: var(--text-3xl);
+    }
+}
+
+.vip-section--dark .vip-section-heading {
+    color: var(--color-text-light);
+}
+
+
+/* ==========================================================================
+   Interior Page Header — used by all page-{slug}.php templates
+   Dark band matching SECT-01 hero tone
+   ========================================================================== */
+
+.vip-page-header {
+    background: var(--color-bg-dark);
+    padding: var(--space-16) 0;
+    text-align: center;
+}
+
+.vip-page-header__title {
+    font-family: var(--font-heading);
+    font-size: var(--text-4xl);
+    font-weight: 700;
+    color: var(--color-text-light);
+    line-height: var(--leading-tight);
+    margin-bottom: var(--space-4);
+}
+
+.vip-page-header__sub {
+    font-size: var(--text-lg);
+    color: var(--color-text-light-muted);
+    line-height: var(--leading-relaxed);
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+   FAQ + Areas Served — editor content area
+   Applied to the_content() output on pages using WP block editor
+   ========================================================================== */
+
+.vip-faq-content h2 {
+    font-family: var(--font-heading);
+    font-size: var(--text-2xl);
+    color: var(--color-text-primary);
+    margin: var(--space-8) 0 var(--space-4);
+}
+
+.vip-faq-content p {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+    margin-bottom: var(--space-4);
+}
