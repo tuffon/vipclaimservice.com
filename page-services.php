@@ -1,0 +1,53 @@
+<?php
+/**
+ * Services overview page template — /services/
+ * Sections: page-header → services-grid (auto-queries vip_service CPT) → fee-transparency → cta-banner
+ * Note: services-grid renders 6 cards automatically — headline is intentionally empty (cards are self-explanatory).
+ */
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+get_header();
+?>
+
+<div class="vip-page-single">
+
+	<div class="vip-page-header">
+		<div class="vip-container">
+			<h1 class="vip-page-header__title">Our Services</h1>
+			<p class="vip-page-header__sub">We handle all types of property damage claims — from initial review to final settlement.</p>
+		</div>
+	</div>
+
+	<?php
+	// SECT-03 — Services Grid (auto-queries vip_service CPT)
+	get_template_part(
+		'template-parts/sections/services-grid',
+		null,
+		array(
+			'headline' => '',
+		)
+	);
+
+	// SECT-10 — Fee Transparency
+	get_template_part(
+		'template-parts/sections/fee-transparency',
+		null,
+		array(
+			'headline' => 'No Upfront Cost — Ever',
+		)
+	);
+
+	// SECT-07 — CTA Banner
+	get_template_part(
+		'template-parts/sections/cta-banner',
+		null,
+		array()
+	);
+	?>
+
+</div><!-- .vip-page-single -->
+
+<?php
+get_footer();

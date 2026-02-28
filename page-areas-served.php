@@ -1,0 +1,46 @@
+<?php
+/**
+ * Areas Served page template — /areas-served/
+ * Sections: page-header → editor content (the_content) → cta-banner
+ * Geographic content managed via WordPress block editor.
+ */
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+get_header();
+
+while ( have_posts() ) :
+	the_post();
+	?>
+
+	<div class="vip-page-single">
+
+		<div class="vip-page-header">
+			<div class="vip-container">
+				<h1 class="vip-page-header__title">Areas We Serve</h1>
+				<p class="vip-page-header__sub">Serving homeowners and property owners across Pennsylvania and surrounding states.</p>
+			</div>
+		</div>
+
+		<section class="vip-section vip-section--white">
+			<div class="vip-container">
+				<?php the_content(); ?>
+			</div>
+		</section>
+
+		<?php
+		// SECT-07 — CTA Banner
+		get_template_part(
+			'template-parts/sections/cta-banner',
+			null,
+			array()
+		);
+		?>
+
+	</div><!-- .vip-page-single -->
+
+	<?php
+endwhile;
+
+get_footer();
