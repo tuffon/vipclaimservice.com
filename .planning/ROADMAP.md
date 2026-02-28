@@ -8,7 +8,7 @@ Eight sequential phases build a WordPress marketing site from local environment 
 
 - [x] **Phase 1: Dev Environment & Theme Foundation** — GP child theme, design system CSS, asset pipeline
 - [x] **Phase 2: Global Components** — Sticky header, footer, trust bar, alert/banner component
-- [ ] **Phase 3: Content Architecture & CPT** — Service CPT, URL structure, blog taxonomy and templates
+- [x] **Phase 3: Content Architecture & CPT** — Service CPT, URL structure, blog taxonomy and templates
 - [ ] **Phase 4: Modular Section Library** — All 12 reusable PHP template parts
 - [ ] **Phase 5: Core Page Templates** — All 8 core pages assembled from section library
 - [ ] **Phase 6: Trust & Conversion Implementation** — Content population and conversion patterns applied site-wide
@@ -71,9 +71,9 @@ Plans:
 **Plans**: TBD (~3 plans)
 
 Plans:
-- [ ] 03-01: CPT + taxonomy + idempotent seeder (6 posts, terms, categories, blog page, permalink config)
-- [ ] 03-02: Single service template (single-vip_service.php) + testimonial meta box
-- [ ] 03-03: Blog archive (home.php) + category/tag archive (archive.php) + Phase 3 verification
+- [x] 03-01: CPT + taxonomy + idempotent seeder (6 posts, terms, categories, blog page, permalink config)
+- [x] 03-02: Single service template (single-vip_service.php) + testimonial meta box
+- [x] 03-03: Blog archive (home.php) + category/tag archive (archive.php) + Phase 3 verification
 
 ---
 
@@ -195,7 +195,7 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Dev Environment & Theme Foundation | 2/2 | Complete | 2026-02-28 |
 | 2. Global Components | 3/3 | Complete | 2026-02-28 |
-| 3. Content Architecture & CPT | 0/3 | Planned | — |
+| 3. Content Architecture & CPT | 3/3 | Complete | 2026-02-28 |
 | 4. Modular Section Library | 0/3 | Not started | — |
 | 5. Core Page Templates | 0/3 | Not started | — |
 | 6. Trust & Conversion Implementation | 0/4 | Not started | — |
