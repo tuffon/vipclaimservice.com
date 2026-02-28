@@ -71,7 +71,7 @@ Requirements for initial release. Each maps to roadmap phases.
 - [ ] **TRST-04**: Team bios include credentials, headshots, and experience — real people with verifiable expertise
 - [ ] **TRST-05**: Association and partner logos displayed: NAPIA, BBB, state PA association where applicable
 - [ ] **TRST-06**: Google Business Profile integration — Google reviews embedded or linked, Google Maps embed on Contact page
-- [ ] **TRST-07**: Case studies section and individual case study template — structured narratives: damage type, initial insurance offer, VIP involvement, final outcome, dollar delta recovered (firm provides content before launch)
+- [ ] **TRST-07**: Case studies section component and individual case study template exist and render structured narratives (damage type, initial offer, VIP outcome, dollar delta) — v1 deliverable is the template; actual case study content published separately when firm provides narratives (not a launch blocker)
 
 ### Conversion & CTA Patterns (CONV)
 
@@ -158,76 +158,76 @@ Which phases cover which requirements. Updated by create-roadmap.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| DSYS-01 | — | Pending |
-| DSYS-02 | — | Pending |
-| DSYS-03 | — | Pending |
-| DSYS-04 | — | Pending |
-| DSYS-05 | — | Pending |
-| GLOB-01 | — | Pending |
-| GLOB-02 | — | Pending |
-| GLOB-03 | — | Pending |
-| GLOB-04 | — | Pending |
-| GLOB-05 | — | Pending |
-| SECT-01 | — | Pending |
-| SECT-02 | — | Pending |
-| SECT-03 | — | Pending |
-| SECT-04 | — | Pending |
-| SECT-05 | — | Pending |
-| SECT-06 | — | Pending |
-| SECT-07 | — | Pending |
-| SECT-08 | — | Pending |
-| SECT-09 | — | Pending |
-| SECT-10 | — | Pending |
-| SECT-11 | — | Pending |
-| SECT-12 | — | Pending |
-| PAGE-01 | — | Pending |
-| PAGE-02 | — | Pending |
-| PAGE-03 | — | Pending |
-| PAGE-04 | — | Pending |
-| PAGE-05 | — | Pending |
-| PAGE-06 | — | Pending |
-| PAGE-07 | — | Pending |
-| PAGE-08 | — | Pending |
-| SRVC-01 | — | Pending |
-| SRVC-02 | — | Pending |
-| SRVC-03 | — | Pending |
-| SRVC-04 | — | Pending |
-| BLOG-01 | — | Pending |
-| BLOG-02 | — | Pending |
-| BLOG-03 | — | Pending |
-| BLOG-04 | — | Pending |
-| TRST-01 | — | Pending |
-| TRST-02 | — | Pending |
-| TRST-03 | — | Pending |
-| TRST-04 | — | Pending |
-| TRST-05 | — | Pending |
-| TRST-06 | — | Pending |
-| TRST-07 | — | Pending |
-| CONV-01 | — | Pending |
-| CONV-02 | — | Pending |
-| CONV-03 | — | Pending |
-| CONV-04 | — | Pending |
-| CONV-05 | — | Pending |
-| CONV-06 | — | Pending |
-| CONV-07 | — | Pending |
-| CONV-08 | — | Pending |
-| INTG-01 | — | Pending |
-| INTG-02 | — | Pending |
-| INTG-03 | — | Pending |
-| INTG-04 | — | Pending |
-| TECH-01 | — | Pending |
-| TECH-02 | — | Pending |
-| TECH-03 | — | Pending |
-| TECH-04 | — | Pending |
-| TECH-05 | — | Pending |
-| TECH-06 | — | Pending |
-| TECH-07 | — | Pending |
-| TECH-08 | — | Pending |
+| DSYS-01 | Phase 1 | Pending |
+| DSYS-02 | Phase 1 | Pending |
+| DSYS-03 | Phase 1 | Pending |
+| DSYS-04 | Phase 1 | Pending |
+| DSYS-05 | Phase 1 | Pending |
+| GLOB-01 | Phase 2 | Pending |
+| GLOB-02 | Phase 2 | Pending |
+| GLOB-03 | Phase 2 | Pending |
+| GLOB-04 | Phase 2 | Pending |
+| GLOB-05 | Phase 2 | Pending |
+| SRVC-01 | Phase 3 | Pending |
+| SRVC-02 | Phase 3 | Pending |
+| SRVC-03 | Phase 3 | Pending |
+| SRVC-04 | Phase 3 | Pending |
+| BLOG-01 | Phase 3 | Pending |
+| BLOG-02 | Phase 3 | Pending |
+| BLOG-03 | Phase 3 | Pending |
+| BLOG-04 | Phase 3 | Pending |
+| SECT-01 | Phase 4 | Pending |
+| SECT-02 | Phase 4 | Pending |
+| SECT-03 | Phase 4 | Pending |
+| SECT-04 | Phase 4 | Pending |
+| SECT-05 | Phase 4 | Pending |
+| SECT-06 | Phase 4 | Pending |
+| SECT-07 | Phase 4 | Pending |
+| SECT-08 | Phase 4 | Pending |
+| SECT-09 | Phase 4 | Pending |
+| SECT-10 | Phase 4 | Pending |
+| SECT-11 | Phase 4 | Pending |
+| SECT-12 | Phase 4 | Pending |
+| PAGE-01 | Phase 5 | Pending |
+| PAGE-02 | Phase 5 | Pending |
+| PAGE-03 | Phase 5 | Pending |
+| PAGE-04 | Phase 5 | Pending |
+| PAGE-05 | Phase 5 | Pending |
+| PAGE-06 | Phase 5 | Pending |
+| PAGE-07 | Phase 5 | Pending |
+| PAGE-08 | Phase 5 | Pending |
+| TRST-01 | Phase 6 | Pending |
+| TRST-02 | Phase 6 | Pending |
+| TRST-03 | Phase 6 | Pending |
+| TRST-04 | Phase 6 | Pending |
+| TRST-05 | Phase 6 | Pending |
+| TRST-07 | Phase 6 | Pending |
+| CONV-01 | Phase 6 | Pending |
+| CONV-02 | Phase 6 | Pending |
+| CONV-03 | Phase 6 | Pending |
+| CONV-04 | Phase 6 | Pending |
+| CONV-05 | Phase 6 | Pending |
+| CONV-06 | Phase 6 | Pending |
+| CONV-07 | Phase 6 | Pending |
+| CONV-08 | Phase 6 | Pending |
+| INTG-01 | Phase 7 | Pending |
+| INTG-02 | Phase 7 | Pending |
+| INTG-03 | Phase 7 | Pending |
+| INTG-04 | Phase 7 | Pending |
+| TECH-01 | Phase 7 | Pending |
+| TRST-06 | Phase 7 | Pending |
+| TECH-02 | Phase 8 | Pending |
+| TECH-03 | Phase 8 | Pending |
+| TECH-04 | Phase 8 | Pending |
+| TECH-05 | Phase 8 | Pending |
+| TECH-06 | Phase 8 | Pending |
+| TECH-07 | Phase 8 | Pending |
+| TECH-08 | Phase 8 | Pending |
 
 **Coverage:**
 - v1 requirements: 65 total
-- Mapped to phases: 0 (pending create-roadmap)
-- Unmapped: 65 ⚠️
+- Mapped to phases: 65
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-02-27*
