@@ -51,8 +51,9 @@ Plans:
 **Plans**: TBD (~2 plans)
 
 Plans:
-- [ ] 02-01: Sticky header + CTA button + tap-to-call (GP hooks + Customizer)
-- [ ] 02-02: Multi-column footer + trust signals bar + alert/banner component
+- [ ] 02-01: PHP foundation — constants, nav menus, hook callbacks, admin settings, enqueue chain
+- [ ] 02-02: Global components CSS + alert dismiss JS
+- [ ] 02-03: GP Customizer config + visual verification (GLOB-01 through GLOB-05)
 
 ---
 
@@ -193,7 +194,7 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Dev Environment & Theme Foundation | 2/2 | Complete | 2026-02-28 |
-| 2. Global Components | 0/2 | Not started | — |
+| 2. Global Components | 0/3 | Planned | — |
 | 3. Content Architecture & CPT | 0/3 | Not started | — |
 | 4. Modular Section Library | 0/3 | Not started | — |
 | 5. Core Page Templates | 0/3 | Not started | — |
