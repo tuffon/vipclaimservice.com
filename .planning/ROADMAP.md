@@ -7,7 +7,7 @@ Eight sequential phases build a WordPress marketing site from local environment 
 ## Phases
 
 - [x] **Phase 1: Dev Environment & Theme Foundation** — GP child theme, design system CSS, asset pipeline
-- [ ] **Phase 2: Global Components** — Sticky header, footer, trust bar, alert/banner component
+- [x] **Phase 2: Global Components** — Sticky header, footer, trust bar, alert/banner component
 - [ ] **Phase 3: Content Architecture & CPT** — Service CPT, URL structure, blog taxonomy and templates
 - [ ] **Phase 4: Modular Section Library** — All 12 reusable PHP template parts
 - [ ] **Phase 5: Core Page Templates** — All 8 core pages assembled from section library
@@ -51,9 +51,9 @@ Plans:
 **Plans**: TBD (~2 plans)
 
 Plans:
-- [ ] 02-01: PHP foundation — constants, nav menus, hook callbacks, admin settings, enqueue chain
-- [ ] 02-02: Global components CSS + alert dismiss JS
-- [ ] 02-03: GP Customizer config + visual verification (GLOB-01 through GLOB-05)
+- [x] 02-01: PHP foundation — constants, nav menus, hook callbacks, admin settings, enqueue chain
+- [x] 02-02: Global components CSS + alert dismiss JS
+- [x] 02-03: GP Customizer config + visual verification (GLOB-01 through GLOB-05)
 
 ---
 
@@ -194,7 +194,7 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Dev Environment & Theme Foundation | 2/2 | Complete | 2026-02-28 |
-| 2. Global Components | 0/3 | Planned | — |
+| 2. Global Components | 3/3 | Complete | 2026-02-28 |
 | 3. Content Architecture & CPT | 0/3 | Planned | — |
 | 4. Modular Section Library | 0/3 | Not started | — |
 | 5. Core Page Templates | 0/3 | Not started | — |
