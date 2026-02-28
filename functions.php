@@ -14,6 +14,11 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
+// -- Phase 2+ Module Includes ------------------------------------------------
+require_once get_stylesheet_directory() . '/inc/setup.php';
+require_once get_stylesheet_directory() . '/inc/hooks-global-components.php';
+require_once get_stylesheet_directory() . '/inc/admin-settings.php';
+
 /**
  * Enqueue parent and child stylesheets.
  * Design system CSS and typography CSS added in Plan 01-02.
@@ -59,11 +64,28 @@ function vip_enqueue_styles() {
         $child_version
     );
 
-    // 5. Child theme stylesheet (last in chain)
+    // 5. Global components - alert bar, trust bar, nav CTA, footer (requires design tokens + typography)
+    wp_enqueue_style(
+        'vip-global-components',
+        get_stylesheet_directory_uri() . '/assets/css/global-components.css',
+        [ 'vip-typography' ],
+        $child_version
+    );
+
+    // Global components JS - alert bar dismiss (vanilla JS, no jQuery)
+    wp_enqueue_script(
+        'vip-global-components-js',
+        get_stylesheet_directory_uri() . '/assets/js/global-components.js',
+        [],
+        $child_version,
+        true
+    );
+
+    // 6. Child theme stylesheet (last in chain - wins cascade)
     wp_enqueue_style(
         'child-style',
         get_stylesheet_uri(),
-        [ 'vip-typography' ],
+        [ 'vip-global-components' ],
         $child_version
     );
 }
