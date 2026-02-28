@@ -21,19 +21,48 @@ if ( ! defined( 'ABSPATH' ) ) {
 add_action( 'wp_enqueue_scripts', 'vip_enqueue_styles' );
 
 function vip_enqueue_styles() {
-    // GeneratePress parent stylesheet - must load first
+    $parent_version = wp_get_theme( get_template() )->get( 'Version' );
+    $child_version  = wp_get_theme()->get( 'Version' );
+
+    // 1. GeneratePress parent stylesheet
     wp_enqueue_style(
         'parent-style',
         get_template_directory_uri() . '/style.css',
         [],
-        wp_get_theme( get_template() )->get( 'Version' )
+        $parent_version
     );
 
-    // Child theme stylesheet - depends on parent
+    // 2. Google Fonts - Playfair Display (heading serif) + DM Sans (body sans-serif)
+    //    display=swap prevents invisible text during load (FOIT)
+    //    null version prevents ?ver= appended to Google Fonts URL
+    wp_enqueue_style(
+        'vip-google-fonts',
+        'https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap',
+        [],
+        null
+    );
+
+    // 3. Design system - color tokens, spacing, layout utilities
+    wp_enqueue_style(
+        'vip-design-system',
+        get_stylesheet_directory_uri() . '/assets/css/design-system.css',
+        [ 'parent-style' ],
+        $child_version
+    );
+
+    // 4. Typography - font pairing, type scale (requires design tokens + fonts)
+    wp_enqueue_style(
+        'vip-typography',
+        get_stylesheet_directory_uri() . '/assets/css/typography.css',
+        [ 'vip-design-system', 'vip-google-fonts' ],
+        $child_version
+    );
+
+    // 5. Child theme stylesheet (last in chain)
     wp_enqueue_style(
         'child-style',
         get_stylesheet_uri(),
-        [ 'parent-style' ],
-        wp_get_theme()->get( 'Version' )
+        [ 'vip-typography' ],
+        $child_version
     );
 }
