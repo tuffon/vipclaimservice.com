@@ -18,7 +18,8 @@ if ( ! defined( 'ABSPATH' ) ) {
  * Enqueue parent and child stylesheets.
  * Design system CSS and typography CSS added in Plan 01-02.
  */
-add_action( 'wp_enqueue_scripts', 'vip_enqueue_styles' );
+// Load child theme styles late so token/typography overrides win final cascade order.
+add_action( 'wp_enqueue_scripts', 'vip_enqueue_styles', 100 );
 
 function vip_enqueue_styles() {
     $parent_version = wp_get_theme( get_template() )->get( 'Version' );
