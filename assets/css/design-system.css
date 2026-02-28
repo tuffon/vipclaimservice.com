@@ -1,0 +1,209 @@
+/*
+ * VIP Claim Service - Design System
+ * CSS custom properties at :root override GeneratePress tokens.
+ * All theme-specific classes namespaced: vip-
+ * Never use !important here - override via custom properties only.
+ */
+
+:root {
+    /* =============================================
+       COLORS
+       ============================================= */
+
+    /* Primary - Deep Charcoal (editorial base) */
+    --color-charcoal:       #2B2B2B;
+    --color-charcoal-dark:  #1C1C1C;
+    --color-charcoal-mid:   #3D3D3D;
+    --color-charcoal-light: #5A5A5A;
+
+    /* Accent - Champagne Gold (apply sparingly) */
+    --color-gold:           #C9A84C;
+    --color-gold-hover:     #B8973A;
+    --color-gold-muted:     #E8D5A3;
+    --color-gold-on-dark:   #D4B96A;  /* Slightly brighter for dark backgrounds */
+
+    /* Backgrounds */
+    --color-bg-white:    #FFFFFF;
+    --color-bg-warm:     #F5F0EB;   /* Alternating section - soft warm neutral */
+    --color-bg-charcoal: #2B2B2B;   /* Dark section (hero, CTA bands) */
+
+    /* Text */
+    --color-text-primary:   #2B2B2B;
+    --color-text-secondary: #5A5A5A;
+    --color-text-muted:     #8A8A8A;
+    --color-text-light:     #FFFFFF;
+    --color-text-light-muted: rgba(255, 255, 255, 0.80);
+
+    /* Borders */
+    --color-border:      #E0D9D0;
+    --color-border-gold: #C9A84C;
+
+    /* GeneratePress token overrides - exact names from GP 3.6.1 source (css-output.php)
+     * GP does not use --color-* prefixed properties. Actual names are short slugs.
+     * These override GP's Global Colors system so GP components inherit VIP's palette.
+     * Font-family/size are NOT GP custom properties - GP emits those as direct CSS declarations. */
+    --base:       #FFFFFF;
+    --base-2:     #F5F0EB;
+    --base-3:     #E0D9D0;
+    --contrast:   #2B2B2B;
+    --contrast-2: #5A5A5A;
+    --contrast-3: #8A8A8A;
+    --accent:     #C9A84C;
+
+    /* =============================================
+       TYPOGRAPHY
+       ============================================= */
+
+    --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    --font-body:    'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+    /* Type Scale (rem - base 16px) */
+    --text-xs:   0.75rem;    /*  12px */
+    --text-sm:   0.875rem;   /*  14px */
+    --text-base: 1rem;       /*  16px */
+    --text-lg:   1.125rem;   /*  18px */
+    --text-xl:   1.25rem;    /*  20px */
+    --text-2xl:  1.5rem;     /*  24px */
+    --text-3xl:  1.875rem;   /*  30px */
+    --text-4xl:  2.25rem;    /*  36px */
+    --text-5xl:  3rem;       /*  48px */
+    --text-6xl:  3.75rem;    /*  60px */
+
+    /* Line Heights */
+    --leading-tight:   1.2;
+    --leading-snug:    1.35;
+    --leading-normal:  1.5;
+    --leading-relaxed: 1.65;
+
+    /* =============================================
+       SPACING
+       ============================================= */
+
+    --space-1:  0.25rem;   /*  4px */
+    --space-2:  0.5rem;    /*  8px */
+    --space-3:  0.75rem;   /*  12px */
+    --space-4:  1rem;      /*  16px */
+    --space-5:  1.25rem;   /*  20px */
+    --space-6:  1.5rem;    /*  24px */
+    --space-8:  2rem;      /*  32px */
+    --space-10: 2.5rem;    /*  40px */
+    --space-12: 3rem;      /*  48px */
+    --space-16: 4rem;      /*  64px */
+    --space-20: 5rem;      /*  80px */
+    --space-24: 6rem;      /*  96px */
+
+    /* Section vertical padding */
+    --section-py:    5rem;   /* 80px desktop */
+    --section-py-sm: 3rem;   /* 48px mobile */
+
+    /* =============================================
+       LAYOUT
+       ============================================= */
+
+    --container-max:     1200px;
+    --container-wide:    1440px;
+    --container-narrow:  760px;
+    --container-px:      1.5rem;   /* 24px - horizontal padding on mobile */
+    --container-px-md:   2rem;     /* 32px - tablet+ */
+
+    /* =============================================
+       EFFECTS
+       ============================================= */
+
+    --radius-sm:  2px;
+    --radius-md:  4px;
+    --radius-lg:  8px;
+
+    --shadow-sm:  0 1px 3px rgba(0, 0, 0, 0.10);
+    --shadow-md:  0 4px 16px rgba(0, 0, 0, 0.12);
+    --shadow-lg:  0 8px 32px rgba(0, 0, 0, 0.16);
+
+    --transition-fast:   150ms ease;
+    --transition-base:   250ms ease;
+    --transition-slow:   400ms ease;
+
+    /* Gold accent divider (used in headings, section intros) */
+    --gold-rule-width:   3rem;
+    --gold-rule-height:  2px;
+}
+
+
+/* =============================================
+   UTILITY CLASSES
+   ============================================= */
+
+/* Container - centers content with max-width */
+.vip-container {
+    width: 100%;
+    max-width: var(--container-max);
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: var(--container-px);
+    padding-right: var(--container-px);
+}
+
+.vip-container--wide {
+    max-width: var(--container-wide);
+}
+
+.vip-container--narrow {
+    max-width: var(--container-narrow);
+}
+
+@media (min-width: 768px) {
+    .vip-container,
+    .vip-container--wide,
+    .vip-container--narrow {
+        padding-left: var(--container-px-md);
+        padding-right: var(--container-px-md);
+    }
+}
+
+/* Section wrapper - standard vertical padding */
+.vip-section {
+    padding-top: var(--section-py-sm);
+    padding-bottom: var(--section-py-sm);
+}
+
+@media (min-width: 768px) {
+    .vip-section {
+        padding-top: var(--section-py);
+        padding-bottom: var(--section-py);
+    }
+}
+
+/* Section background variants (alternating rhythm) */
+.vip-section--white {
+    background-color: var(--color-bg-white);
+}
+
+.vip-section--warm {
+    background-color: var(--color-bg-warm);
+}
+
+.vip-section--dark {
+    background-color: var(--color-bg-charcoal);
+    color: var(--color-text-light);
+}
+
+/* Gold rule - decorative divider above section headings */
+.vip-gold-rule {
+    display: block;
+    width: var(--gold-rule-width);
+    height: var(--gold-rule-height);
+    background-color: var(--color-gold);
+    margin-bottom: var(--space-6);
+}
+
+/* Visually hidden (accessible) */
+.vip-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
