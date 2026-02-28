@@ -10,18 +10,18 @@ See: .planning/PROJECT.md (updated 2026-02-27)
 ## Current Position
 
 Phase: 5 of 8 (Core Page Templates)
-Plan: 1 of 3 complete (05-01 done)
+Plan: 2 of 3 complete (05-01 done, 05-02 done)
 Status: In progress
-Last activity: 2026-02-28 — Completed 05-01-PLAN.md (homepage + seeder v2.0 + page-header CSS)
+Last activity: 2026-02-28 — Completed 05-02-PLAN.md (About, Our Process, Testimonials, FAQ page templates)
 
-Progress: ████░░░░░░ 41%
+Progress: █████░░░░░ 50%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 9
-- Average duration: ~30 min
-- Total execution time: ~4.4 hours
+- Total plans completed: 10
+- Average duration: ~28 min
+- Total execution time: ~4.6 hours
 
 **By Phase:**
 
@@ -31,10 +31,10 @@ Progress: ████░░░░░░ 41%
 | 2. Global Components | 3 | ~70 min | ~23 min |
 | 3. Content Architecture & CPT | 3 | ~95 min | ~32 min |
 | 4. Modular Section Library | 1 | ~2 min | ~2 min |
-| 5. Core Page Templates | 1 | ~2 min | ~2 min |
+| 5. Core Page Templates | 2 | ~20 min | ~10 min |
 
 **Recent Trend:**
-- Last 5 plans: 02-03, 03-01, 03-02, 03-03, 05-01
+- Last 5 plans: 03-02, 03-03, 05-01, 05-02
 - Trend: Accelerating
 
 ## Accumulated Context
@@ -55,6 +55,9 @@ Recent decisions affecting current work:
 - **Content Architecture**: `vip_service` CPT + `vip_service_type` taxonomy seeded with 6 service posts; blog index at `/blog/` and category archives now working
 - **Phase 5**: Homepage (front-page.php) composes 8 sections; process steps copy matches single-vip_service.php for brand consistency; seeder versioned at '2.0'
 - **Phase 5**: .vip-page-header in sections.css (not global-components.css) — it is a section-level pattern, not global chrome
+- **Phase 5 (05-02)**: Testimonial $args use `name`, `location`, `claim_type` keys (not combined `attribution`) — matches testimonials-block.php template signature
+- **Phase 5 (05-02)**: FAQ page uses the_content() — editor-managed Q&A content requires no code changes to add/update
+- **Phase 5 (05-02)**: recognition section on About page intentionally passed empty items array — SECT-12 guard renders nothing with no orphan markup
 
 ### Pending Todos
 
@@ -65,9 +68,10 @@ None yet.
 - **Phase 7 research flag**: HubSpot embed API, GA4 setup patterns in 2026, and schema rich result eligibility need research before Phase 7 planning
 - **Content dependency**: Firm must provide license numbers, real testimonials, results data, team photos, and association membership details before Phase 6 can complete
 - **Seeder re-run**: On next WP page load the v2.0 seeder will seed 7 interior pages (guard was '1.0', now checks '2.0'); verify pages appear in WP admin
+- **Phase 6 content**: page-testimonials.php has 6 placeholder testimonials — replace with real client quotes in Phase 6
 
 ## Session Continuity
 
-Last session: 2026-02-28T09:17:18Z
-Stopped at: Completed 05-01-PLAN.md (homepage template, seeder v2.0, page-header CSS)
-Resume file: .planning/phases/05-core-page-templates/05-01-SUMMARY.md
+Last session: 2026-02-28T00:18:00Z
+Stopped at: Completed 05-02-PLAN.md (About, Our Process, Testimonials, FAQ page templates)
+Resume file: .planning/phases/05-core-page-templates/05-02-SUMMARY.md
