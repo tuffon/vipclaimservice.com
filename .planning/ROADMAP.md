@@ -6,7 +6,7 @@ Eight sequential phases build a WordPress marketing site from local environment 
 
 ## Phases
 
-- [ ] **Phase 1: Dev Environment & Theme Foundation** — GP child theme, design system CSS, asset pipeline
+- [x] **Phase 1: Dev Environment & Theme Foundation** — GP child theme, design system CSS, asset pipeline
 - [ ] **Phase 2: Global Components** — Sticky header, footer, trust bar, alert/banner component
 - [ ] **Phase 3: Content Architecture & CPT** — Service CPT, URL structure, blog taxonomy and templates
 - [ ] **Phase 4: Modular Section Library** — All 12 reusable PHP template parts
@@ -31,8 +31,8 @@ Eight sequential phases build a WordPress marketing site from local environment 
 **Plans**: TBD (~2 plans)
 
 Plans:
-- [ ] 01-01: Child theme scaffold + environment bootstrap (LocalWP checkpoint)
-- [ ] 01-02: Design system CSS custom properties + typography + enqueue pipeline
+- [x] 01-01: Child theme scaffold + environment bootstrap (LocalWP checkpoint)
+- [x] 01-02: Design system CSS custom properties + typography + enqueue pipeline
 
 ---
 
@@ -192,7 +192,7 @@ Plans:
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Dev Environment & Theme Foundation | 0/2 | Not started | — |
+| 1. Dev Environment & Theme Foundation | 2/2 | Complete | 2026-02-28 |
 | 2. Global Components | 0/2 | Not started | — |
 | 3. Content Architecture & CPT | 0/3 | Not started | — |
 | 4. Modular Section Library | 0/3 | Not started | — |
