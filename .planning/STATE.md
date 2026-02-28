@@ -5,16 +5,16 @@
 See: .planning/PROJECT.md (updated 2026-02-27)
 
 **Core value:** Generate qualified inbound leads by establishing VIP Claim Service as a credible, trustworthy authority in property claim advocacy
-**Current focus:** Phase 5 — Core Page Templates
+**Current focus:** Phase 6 — Trust & Credibility (Phase 5 complete)
 
 ## Current Position
 
-Phase: 5 of 8 (Core Page Templates)
-Plan: 2/3 auto tasks complete; at checkpoint (05-03 Task 3 — human-verify)
-Status: Awaiting checkpoint approval
-Last activity: 2026-02-28 — 05-03 Tasks 1+2 complete; paused at human-verify checkpoint
+Phase: 5 of 8 (Core Page Templates) — COMPLETE
+Plan: 3/3 complete (05-01, 05-02, 05-03 all done)
+Status: Phase 5 complete — ready for Phase 6
+Last activity: 2026-02-28 — 05-03 checkpoint resolved (user approved visual verification); Phase 5 complete
 
-Progress: █████░░░░░ 55% (2 auto tasks of 05-03 committed; checkpoint pending)
+Progress: ██████░░░░ 63% (Phase 5 complete: 3 plans; Phases 1–5 done: ~13 plans total)
 
 ## Performance Metrics
 
@@ -31,10 +31,10 @@ Progress: █████░░░░░ 55% (2 auto tasks of 05-03 committed; c
 | 2. Global Components | 3 | ~70 min | ~23 min |
 | 3. Content Architecture & CPT | 3 | ~95 min | ~32 min |
 | 4. Modular Section Library | 1 | ~2 min | ~2 min |
-| 5. Core Page Templates | 2 | ~20 min | ~10 min |
+| 5. Core Page Templates | 3 | ~55 min | ~18 min |
 
 **Recent Trend:**
-- Last 5 plans: 03-02, 03-03, 05-01, 05-02
+- Last 5 plans: 03-03, 05-01, 05-02, 05-03
 - Trend: Accelerating
 
 ## Accumulated Context
@@ -58,6 +58,10 @@ Recent decisions affecting current work:
 - **Phase 5 (05-02)**: Testimonial $args use `name`, `location`, `claim_type` keys (not combined `attribution`) — matches testimonials-block.php template signature
 - **Phase 5 (05-02)**: FAQ page uses the_content() — editor-managed Q&A content requires no code changes to add/update
 - **Phase 5 (05-02)**: recognition section on About page intentionally passed empty items array — SECT-12 guard renders nothing with no orphan markup
+- **Phase 5 (05-03)**: GP child theme page templates must call generate_do_attr('content') and generate_do_attr('main') — GP .site-content has display:flex and requires these attributes for correct layout
+- **Phase 5 (05-03)**: page-contact.php HubSpot IDs left empty (wired Phase 7); tel: placeholder updated Phase 6
+- **Phase 5 (05-03)**: page-services.php passes empty headline to services-grid — 6 CPT cards are self-labeling
+- **Phase 5 (05-03)**: page-areas-served.php uses the_content() — geographic copy is editor-managed
 
 ### Pending Todos
 
@@ -67,11 +71,11 @@ None yet.
 
 - **Phase 7 research flag**: HubSpot embed API, GA4 setup patterns in 2026, and schema rich result eligibility need research before Phase 7 planning
 - **Content dependency**: Firm must provide license numbers, real testimonials, results data, team photos, and association membership details before Phase 6 can complete
-- **Seeder re-run**: On next WP page load the v2.0 seeder will seed 7 interior pages (guard was '1.0', now checks '2.0'); verify pages appear in WP admin
 - **Phase 6 content**: page-testimonials.php has 6 placeholder testimonials — replace with real client quotes in Phase 6
+- **Phase 6 content**: page-contact.php uses tel:+1XXXXXXXXXX placeholder — replace with real phone number in Phase 6
 
 ## Session Continuity
 
-Last session: 2026-02-28T00:18:00Z (updated during 05-03 execution)
-Stopped at: 05-03 Task 3 checkpoint (human-verify — all 8 pages navigable)
-Resume file: .planning/phases/05-core-page-templates/05-03-PLAN.md (Task 3 checkpoint resolution)
+Last session: 2026-02-28T15:30:00Z (Phase 5 completion — 05-03 SUMMARY created)
+Stopped at: Phase 5 complete — all 3 plans done; ready to begin Phase 6
+Resume file: None — begin .planning/phases/06-trust-credibility/ (next phase)
