@@ -75,6 +75,100 @@ function vip_force_no_sidebar_layout( $layout ) {
     return 'no-sidebar';
 }
 
+// Force primary navigation structure for v1.1 header requirements.
+add_filter( 'wp_nav_menu_items', 'vip_force_primary_nav_items', 20, 2 );
+
+function vip_force_primary_nav_items( $items, $args ) {
+    if ( ! isset( $args->theme_location ) || 'primary' !== $args->theme_location ) {
+        return $items;
+    }
+
+    $types_of_claims_children = array(
+        array(
+            'label' => 'Water Damage Claims',
+            'url'   => home_url( '/services/water-damage-claims/' ),
+        ),
+        array(
+            'label' => 'Fire Damage Claims',
+            'url'   => home_url( '/services/fire-damage-claims/' ),
+        ),
+        array(
+            'label' => 'Storm & Wind Claims',
+            'url'   => home_url( '/services/storm-wind-damage-claims/' ),
+        ),
+        array(
+            'label' => 'Mold Damage Claims',
+            'url'   => home_url( '/services/mold-damage-claims/' ),
+        ),
+        array(
+            'label' => 'Smoke Damage Claims',
+            'url'   => home_url( '/services/smoke-damage-claims/' ),
+        ),
+        array(
+            'label' => 'Roof Damage Claims',
+            'url'   => home_url( '/services/roof-damage-claims/' ),
+        ),
+    );
+
+    $nav_items = array(
+        array(
+            'label' => 'Home',
+            'url'   => home_url( '/' ),
+        ),
+        array(
+            'label' => 'About',
+            'url'   => home_url( '/about/' ),
+        ),
+        array(
+            'label' => 'Residential Claims',
+            'url'   => home_url( '/residential-claims/' ),
+        ),
+        array(
+            'label' => 'Commercial Claims',
+            'url'   => home_url( '/commercial-claims/' ),
+        ),
+        array(
+            'label' => 'Professional Partners',
+            'url'   => home_url( '/professional-partners/' ),
+        ),
+        array(
+            'label'    => 'Types of Claims',
+            'url'      => home_url( '/services/' ),
+            'children' => $types_of_claims_children,
+        ),
+        array(
+            'label' => 'Contact',
+            'url'   => home_url( '/contact/' ),
+        ),
+    );
+
+    $output = '';
+    foreach ( $nav_items as $item ) {
+        $has_children = isset( $item['children'] ) && is_array( $item['children'] ) && ! empty( $item['children'] );
+        $classes      = 'menu-item';
+        if ( $has_children ) {
+            $classes .= ' menu-item-has-children';
+        }
+
+        $output .= '<li class="' . esc_attr( $classes ) . '">';
+        $output .= '<a href="' . esc_url( $item['url'] ) . '">' . esc_html( $item['label'] ) . '</a>';
+
+        if ( $has_children ) {
+            $output .= '<ul class="sub-menu">';
+            foreach ( $item['children'] as $child ) {
+                $output .= '<li class="menu-item">';
+                $output .= '<a href="' . esc_url( $child['url'] ) . '">' . esc_html( $child['label'] ) . '</a>';
+                $output .= '</li>';
+            }
+            $output .= '</ul>';
+        }
+
+        $output .= '</li>';
+    }
+
+    return $output;
+}
+
 /**
  * Enqueue parent and child stylesheets.
  * Design system CSS and typography CSS added in Plan 01-02.

@@ -68,9 +68,36 @@
     box-shadow: none;
 }
 
+.home:not(.vip-header-scrolled) .site-header .inside-header,
+.home:not(.vip-header-scrolled) .site-header .main-navigation,
+.home:not(.vip-header-scrolled) .site-header .inside-navigation {
+    background-color: transparent !important;
+}
+
 .home.vip-header-scrolled .site-header {
     background-color: var(--color-bg-dark);
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.site-header .inside-header {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+.site-header .main-navigation,
+.site-header .inside-navigation {
+    width: 100%;
+}
+
+.main-navigation .main-nav > ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+.main-navigation .main-nav > ul > li {
+    white-space: nowrap;
 }
 
 .main-navigation .main-nav ul li a,
@@ -86,6 +113,14 @@
 .vip-header-scrolled .main-navigation .main-nav ul li a,
 .vip-header-scrolled .main-navigation .menu-toggle {
     color: var(--color-text-light);
+}
+
+.main-navigation .sub-menu {
+    background-color: var(--color-bg-dark);
+}
+
+.main-navigation .sub-menu a {
+    color: var(--color-text-light) !important;
 }
 
 /* -- Trust Bar (GLOB-04)
