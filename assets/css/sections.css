@@ -887,3 +887,68 @@
     color: var(--color-text-primary);
     margin: var(--space-8) 0 var(--space-3);
 }
+
+/* -- Contact Page: Social Proof + Consultation Paths
+   Used in page-contact.php. Social proof above form (CONV-05).
+   Consultation paths block below form (CONV-02).
+   -------------------------------------------------------------------- */
+
+.vip-contact-social-proof {
+    background-color: var(--color-bg-warm);
+    padding: var(--space-10) 0;
+    border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.vip-contact-social-proof__quote {
+    margin: 0;
+    text-align: center;
+}
+
+.vip-contact-social-proof__quote p {
+    font-family: var(--font-heading);
+    font-size: var(--text-xl);
+    font-style: italic;
+    color: var(--color-text-primary);
+    line-height: var(--leading-relaxed);
+    margin: 0 0 var(--space-4);
+}
+
+.vip-contact-social-proof__quote cite {
+    display: block;
+    font-style: normal;
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+    font-weight: 600;
+}
+
+.vip-contact-consult-paths {
+    padding: var(--space-8) 0;
+    border-top: 1px solid var(--color-border-subtle);
+}
+
+.vip-contact-consult-paths__label {
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+    margin: 0 0 var(--space-3);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.vip-contact-consult-paths__options {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+    margin-bottom: var(--space-3);
+}
+
+.vip-contact-consult-paths__sep {
+    color: var(--color-text-muted);
+}
+
+.vip-contact-consult-paths__hours {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+    margin: 0;
+}
