@@ -118,5 +118,4 @@ while ( have_posts() ) :
     <?php
 endwhile;
 
-get_sidebar();
 get_footer();

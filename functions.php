@@ -63,6 +63,18 @@ function vip_add_sitemap_to_robots( $output, $public ) {
     return $output;
 }
 
+// -- Phase 9: Structural layout lock -------------------------------------------
+// The v1.1 design system uses a single centered content column with no sidebar.
+add_filter( 'generate_sidebar_layout', 'vip_force_no_sidebar_layout' );
+
+function vip_force_no_sidebar_layout( $layout ) {
+    if ( is_admin() ) {
+        return $layout;
+    }
+
+    return 'no-sidebar';
+}
+
 /**
  * Enqueue parent and child stylesheets.
  * Design system CSS and typography CSS added in Plan 01-02.
