@@ -24,6 +24,16 @@ get_header();
 		</div>
 	</div>
 
+	<!-- Social proof — testimonial adjacent to contact form (CONV-05) -->
+	<div class="vip-contact-social-proof">
+		<div class="vip-container vip-container--narrow">
+			<blockquote class="vip-contact-social-proof__quote">
+				<p>&ldquo;VIP Claim Service recovered three times what the insurance company initially offered. I had no idea I was leaving so much money on the table.&rdquo;</p>
+				<cite>&mdash; Sarah M., Philadelphia &middot; Water Damage Claim</cite>
+			</blockquote>
+		</div>
+	</div>
+
 	<?php
 	// SECT-09 — Contact Form (HubSpot embed container — IDs wired in Phase 7)
 	get_template_part(
@@ -38,10 +48,20 @@ get_header();
 	);
 	?>
 
-	<!-- Click-to-call — direct phone link for mobile visitors -->
-	<section class="vip-section vip-section--white">
+	<!-- Consultation paths: phone, form (above), calendar link (CONV-02) -->
+	<section class="vip-section vip-section--white vip-contact-consult-paths">
 		<div class="vip-container vip-container--narrow" style="text-align:center;">
-			<p>Prefer to call? <a href="tel:+1<?php echo esc_attr( VIP_PHONE_RAW ); ?>" class="vip-link--gold">Call us directly</a></p>
+			<p class="vip-contact-consult-paths__label">Other ways to reach us:</p>
+			<div class="vip-contact-consult-paths__options">
+				<a href="tel:+1<?php echo esc_attr( VIP_PHONE_RAW ); ?>" class="vip-link--gold">
+					Call <?php echo esc_html( VIP_PHONE_DISPLAY ); ?>
+				</a>
+				<span class="vip-contact-consult-paths__sep" aria-hidden="true">&middot;</span>
+				<a href="#" class="vip-link--gold vip-contact-consult-paths__calendar">
+					Schedule Online
+				</a>
+			</div>
+			<p class="vip-contact-consult-paths__hours">Available Monday&ndash;Friday, 8am&ndash;6pm</p>
 		</div>
 	</section>
 
@@ -60,10 +80,11 @@ get_header();
 		'template-parts/sections/cta-banner',
 		null,
 		array(
-			'headline'  => 'Prefer to Speak with Someone?',
-			'cta_label' => 'Call Now',
-			'cta_url'   => 'tel:+1' . VIP_PHONE_RAW,
-			'subtext'   => VIP_PHONE_DISPLAY . ' — Available Monday–Friday, 8am–6pm',
+			'headline'      => 'Prefer to Speak with Someone?',
+			'subtext'       => 'No obligation. No upfront cost. You only pay if we increase your settlement.',
+			'cta_label'     => 'Call ' . VIP_PHONE_DISPLAY,
+			'cta_url'       => 'tel:+1' . VIP_PHONE_RAW,
+			'response_time' => 'We respond to all inquiries within 24 hours.',
 		)
 	);
 	?>
