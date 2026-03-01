@@ -57,3 +57,34 @@ function vip_render_hubspot_tracking() {
     <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/<?php echo esc_attr( VIP_HUBSPOT_PORTAL_ID ); ?>.js"></script>
     <?php
 }
+
+add_action( 'wp_head', 'vip_render_gtm_head', 1 );
+
+function vip_render_gtm_head() {
+    if ( ! VIP_GTM_CONTAINER_ID ) {
+        return;
+    }
+    ?>
+    <!-- Google Tag Manager (INTG-04) -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','<?php echo esc_js( VIP_GTM_CONTAINER_ID ); ?>');</script>
+    <!-- End Google Tag Manager -->
+    <?php
+}
+
+add_action( 'wp_body_open', 'vip_render_gtm_body', 1 );
+
+function vip_render_gtm_body() {
+    if ( ! VIP_GTM_CONTAINER_ID ) {
+        return;
+    }
+    ?>
+    <!-- Google Tag Manager (noscript) (INTG-04) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=<?php echo esc_attr( VIP_GTM_CONTAINER_ID ); ?>"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <?php
+}
