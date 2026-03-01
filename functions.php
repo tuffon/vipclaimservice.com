@@ -77,6 +77,7 @@ function vip_force_no_sidebar_layout( $layout ) {
 
 // Force primary navigation structure for v1.1 header requirements.
 add_filter( 'wp_nav_menu_items', 'vip_force_primary_nav_items', 20, 2 );
+add_action( 'init', 'vip_ensure_primary_menu_assignment', 20 );
 
 function vip_force_primary_nav_items( $items, $args ) {
     if ( ! isset( $args->theme_location ) || 'primary' !== $args->theme_location ) {
@@ -167,6 +168,24 @@ function vip_force_primary_nav_items( $items, $args ) {
     }
 
     return $output;
+}
+
+function vip_ensure_primary_menu_assignment() {
+    if ( has_nav_menu( 'primary' ) ) {
+        return;
+    }
+
+    $menu_name = 'VIP Primary Navigation';
+    $menu_obj  = wp_get_nav_menu_object( $menu_name );
+    $menu_id   = $menu_obj ? (int) $menu_obj->term_id : wp_create_nav_menu( $menu_name );
+
+    if ( ! $menu_id || is_wp_error( $menu_id ) ) {
+        return;
+    }
+
+    $locations            = get_theme_mod( 'nav_menu_locations', array() );
+    $locations['primary'] = $menu_id;
+    set_theme_mod( 'nav_menu_locations', $locations );
 }
 
 /**

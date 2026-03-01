@@ -35,4 +35,13 @@
             brandLink.innerHTML = '<span class="vip-brand-line">VIP</span><span class="vip-brand-line">Claim Service</span>';
         }
     }
+
+    // Real consultation block above nav links (desktop).
+    var navInner = document.querySelector('.main-navigation .inside-navigation');
+    if (navInner && !navInner.querySelector('.vip-nav-consult')) {
+        var consult = document.createElement('div');
+        consult.className = 'vip-nav-consult';
+        consult.innerHTML = '<span class="vip-nav-consult__label">Schedule a Consultation</span><span class="vip-nav-consult__phone">&#9742; 818-728-0900</span>';
+        navInner.insertBefore(consult, navInner.firstChild);
+    }
 }());
