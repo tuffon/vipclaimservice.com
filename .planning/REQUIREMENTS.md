@@ -40,14 +40,14 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Core Pages (PAGE)
 
-- [ ] **PAGE-01**: Homepage built from modular sections via front-page.php
-- [ ] **PAGE-02**: About page — firm story, values, team
-- [ ] **PAGE-03**: Services overview page — grid linking to all individual service landing pages
-- [ ] **PAGE-04**: Our Process page — step-by-step claim handling walkthrough with numbered sections
-- [ ] **PAGE-05**: Testimonials page — static testimonials block at launch
-- [ ] **PAGE-06**: FAQ page — block content structured Q&A (not CPT at launch)
-- [ ] **PAGE-07**: Areas Served hub page — geographic coverage with local SEO context; individual city sub-pages deferred post-launch
-- [ ] **PAGE-08**: Contact page — HubSpot form, location info, click-to-call, and all consultation scheduling paths
+- [x] **PAGE-01**: Homepage built from modular sections via front-page.php
+- [x] **PAGE-02**: About page — firm story, values, team
+- [x] **PAGE-03**: Services overview page — grid linking to all individual service landing pages
+- [x] **PAGE-04**: Our Process page — step-by-step claim handling walkthrough with numbered sections
+- [x] **PAGE-05**: Testimonials page — static testimonials block at launch
+- [x] **PAGE-06**: FAQ page — block content structured Q&A (not CPT at launch)
+- [x] **PAGE-07**: Areas Served hub page — geographic coverage with local SEO context; individual city sub-pages deferred post-launch
+- [x] **PAGE-08**: Contact page — HubSpot form, location info, click-to-call, and all consultation scheduling paths
 
 ### Service CPT & Landing Pages (SRVC)
 
@@ -188,14 +188,14 @@ Which phases cover which requirements. Updated by create-roadmap.
 | SECT-10 | Phase 4 | Pending |
 | SECT-11 | Phase 4 | Pending |
 | SECT-12 | Phase 4 | Pending |
-| PAGE-01 | Phase 5 | Pending |
-| PAGE-02 | Phase 5 | Pending |
-| PAGE-03 | Phase 5 | Pending |
-| PAGE-04 | Phase 5 | Pending |
-| PAGE-05 | Phase 5 | Pending |
-| PAGE-06 | Phase 5 | Pending |
-| PAGE-07 | Phase 5 | Pending |
-| PAGE-08 | Phase 5 | Pending |
+| PAGE-01 | Phase 5 | Complete |
+| PAGE-02 | Phase 5 | Complete |
+| PAGE-03 | Phase 5 | Complete |
+| PAGE-04 | Phase 5 | Complete |
+| PAGE-05 | Phase 5 | Complete |
+| PAGE-06 | Phase 5 | Complete |
+| PAGE-07 | Phase 5 | Complete |
+| PAGE-08 | Phase 5 | Complete |
 | TRST-01 | Phase 6 | Pending |
 | TRST-02 | Phase 6 | Pending |
 | TRST-03 | Phase 6 | Pending |
