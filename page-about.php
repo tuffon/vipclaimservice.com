@@ -32,6 +32,37 @@ get_header();
 			'body'     => '<p>VIP Claim Service is a licensed public adjusting firm. We represent homeowners and property owners — never insurance companies. Our entire business model is built on getting you the settlement you actually deserve.</p>',
 		)
 	);
+	// Team Bios (TRST-04) — placeholder content, replaced with real headshots/bios when firm provides.
+	?>
+
+	<section class="vip-section vip-section--white vip-section-team">
+		<div class="vip-container">
+			<h2 class="vip-section-heading">Meet Your Advocates</h2>
+			<div class="vip-team-bios">
+
+				<div class="vip-team-bio">
+					<div class="vip-team-bio__photo vip-team-bio__photo--placeholder" aria-hidden="true"></div>
+					<div class="vip-team-bio__content">
+						<h3 class="vip-team-bio__name">Michael V.</h3>
+						<p class="vip-team-bio__title">Licensed Public Adjuster — PA License #XXXXXX</p>
+						<p class="vip-team-bio__bio">With over 15 years handling property damage claims across Pennsylvania, Michael founded VIP Claim Service to give policyholders the same professional representation that insurance companies use. He has recovered millions in settlements for residential and commercial clients.</p>
+					</div>
+				</div>
+
+				<div class="vip-team-bio">
+					<div class="vip-team-bio__photo vip-team-bio__photo--placeholder" aria-hidden="true"></div>
+					<div class="vip-team-bio__content">
+						<h3 class="vip-team-bio__name">Jessica R.</h3>
+						<p class="vip-team-bio__title">Senior Claims Specialist</p>
+						<p class="vip-team-bio__bio">Jessica brings deep expertise in damage documentation and policy interpretation. She works directly with clients throughout the claims process — from initial inspection through final settlement — ensuring every detail is captured and every entitlement is pursued.</p>
+					</div>
+				</div>
+
+			</div><!-- .vip-team-bios -->
+		</div><!-- .vip-container -->
+	</section>
+
+	<?php
 
 	// SECT-11 — Outcome Contrast
 	get_template_part(
