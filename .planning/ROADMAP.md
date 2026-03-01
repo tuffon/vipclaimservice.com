@@ -28,7 +28,7 @@ Full details: [milestones/v1.0-ROADMAP.md](milestones/v1.0-ROADMAP.md)
 ## v1.1 Brand Authority Consolidation
 
 - [x] Phase 9: Structural Correction
-- [ ] Phase 10: Color Theme System + Decision Gate *(blocks Phase 11)*
+- [ ] Phase 10: Color Theme System + Deferred Palette Decision
 - [ ] Phase 11: Hero & Header
 - [ ] Phase 12: Design Elevation + Visual Restraint
 
@@ -68,7 +68,7 @@ Plans:
 4. All three variants pass WCAG AA contrast (≥ 4.5:1 text, ≥ 3:1 UI components) with no accessibility regressions
 5. One palette selected, documented in STATE.md with articulated rationale — Phase 11 does not start until this record exists
 
-**DECISION GATE:** Phase 11 is blocked until the palette selection is recorded in STATE.md.
+**DECISION NOTE:** Palette selection is deferred. Phase 11 is explicitly unblocked by user directive and may proceed before final palette lock.
 
 **Plans:** 2/4 (decision deferred)
 
@@ -86,7 +86,7 @@ Plans:
 
 **Requirements:** HERO-01, HERO-02, HERO-03, HERO-04, HERO-05, HERO-06, HERO-07, HERO-08, HERO-09, HERO-10, HERO-11
 
-**Prerequisites:** Phase 10 palette decision documented in STATE.md
+**Prerequisites:** Phase 10 implementation baseline complete (palette decision may remain deferred)
 
 **Success Criteria:**
 1. Hero is full-viewport height with ≤200kb optimized WebP editorial stock photo and dark overlay — headline and CTA legible at all viewport widths
@@ -129,4 +129,4 @@ Plans:
 ---
 
 *Roadmap created: 2026-03-01*
-*Last updated: 2026-03-01 — Phase 10 in progress; palette decision deferred*
+*Last updated: 2026-03-01 — Phase 11 unblocked; palette decision deferred to later milestone*

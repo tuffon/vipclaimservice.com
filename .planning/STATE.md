@@ -36,11 +36,11 @@ Progress: ███░░░░░░░ 33% (v1.1 Phase 9 complete; Phase 10 pa
 
 ### Decision Gate
 
-Phase 11 (Hero & Header) is BLOCKED until Phase 10 (Color Theme System) palette decision is recorded in STATE.md.
+Phase 11 (Hero & Header) is UNBLOCKED. Palette selection is intentionally deferred to a later milestone while development proceeds.
 
 - **Selected palette:** deferred (live A/B visual testing active)
 - **Rationale:** final palette decision postponed by user to observe variants in real usage before lock-in
-- **Phase 11 unblocked:** pending palette selection
+- **Phase 11 unblocked:** 2026-03-01 (by user directive)
 
 ### Pending Todos
 
@@ -53,6 +53,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-03-01 (Phase 10 Wave 1 complete)
-Stopped at: 10-03 decision checkpoint deferred; continue once palette is selected
-Resume: `$gsd-execute-phase 10`
+Last session: 2026-03-01 (Phase 10 Wave 1 complete; dependency policy updated)
+Stopped at: Phase 11 unblocked; continue development while palette decision remains deferred
+Resume: `$gsd-execute-phase 11`
