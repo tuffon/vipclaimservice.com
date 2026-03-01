@@ -146,7 +146,7 @@ function vip_force_primary_nav_items( $items, $args ) {
     $output = '';
     foreach ( $nav_items as $item ) {
         $has_children = isset( $item['children'] ) && is_array( $item['children'] ) && ! empty( $item['children'] );
-        $classes      = 'menu-item';
+        $classes      = 'menu-item vip-nav-item';
         if ( $has_children ) {
             $classes .= ' menu-item-has-children';
         }
@@ -157,7 +157,7 @@ function vip_force_primary_nav_items( $items, $args ) {
         if ( $has_children ) {
             $output .= '<ul class="sub-menu">';
             foreach ( $item['children'] as $child ) {
-                $output .= '<li class="menu-item">';
+                $output .= '<li class="menu-item vip-nav-child">';
                 $output .= '<a href="' . esc_url( $child['url'] ) . '">' . esc_html( $child['label'] ) . '</a>';
                 $output .= '</li>';
             }

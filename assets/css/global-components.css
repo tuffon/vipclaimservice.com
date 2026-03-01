@@ -139,6 +139,15 @@
     white-space: nowrap;
 }
 
+/* Hard lock menu to project-approved items only. */
+.main-navigation .main-nav > ul > li:not(.vip-nav-item) {
+    display: none !important;
+}
+
+.main-navigation .main-nav > ul > li .sub-menu > li:not(.vip-nav-child) {
+    display: none !important;
+}
+
 .main-navigation .main-nav ul li a,
 .main-navigation .menu-toggle {
     color: var(--color-text-light);
