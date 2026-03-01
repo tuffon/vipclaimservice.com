@@ -806,3 +806,77 @@
     line-height: var(--leading-relaxed);
     margin: 0;
 }
+
+/* -- Case Study Single Template
+   Used by single-vip_case_study.php.
+   Outcome bar: dark band with 3 stat columns.
+   -------------------------------------------------------------------- */
+
+.vip-case-outcome-bar {
+    background-color: var(--color-bg-charcoal);
+    padding: var(--space-10) 0;
+}
+
+.vip-case-outcome-bar__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-8) var(--space-16);
+}
+
+.vip-case-outcome-bar__item {
+    text-align: center;
+}
+
+.vip-case-outcome-bar__label {
+    display: block;
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-text-light-muted);
+    margin-bottom: var(--space-2);
+}
+
+.vip-case-outcome-bar__value {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: var(--text-3xl);
+    font-weight: 700;
+    color: var(--color-text-light);
+    line-height: var(--leading-tight);
+}
+
+.vip-case-outcome-bar__value--gold {
+    color: var(--color-gold-on-dark);
+}
+
+.vip-case-outcome-bar__item--before .vip-case-outcome-bar__value {
+    color: var(--color-text-light-muted);
+}
+
+.vip-case-study-narrative {
+    padding: var(--space-16) 0;
+}
+
+.vip-prose p {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+    margin-bottom: var(--space-5);
+}
+
+.vip-prose h2 {
+    font-family: var(--font-heading);
+    font-size: var(--text-2xl);
+    color: var(--color-text-primary);
+    margin: var(--space-10) 0 var(--space-4);
+}
+
+.vip-prose h3 {
+    font-family: var(--font-heading);
+    font-size: var(--text-xl);
+    color: var(--color-text-primary);
+    margin: var(--space-8) 0 var(--space-3);
+}
