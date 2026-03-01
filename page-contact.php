@@ -41,8 +41,8 @@ get_header();
 		null,
 		array(
 			'headline'           => 'Talk to a Licensed Public Adjuster Today',
-			'hubspot_portal_id'  => '',
-			'hubspot_form_id'    => '',
+			'hubspot_portal_id'  => VIP_HUBSPOT_PORTAL_ID,
+			'hubspot_form_id'    => VIP_HUBSPOT_FORM_ID_CONTACT,
 			'microcopy'          => 'No obligation. Confidential. No upfront cost. You remain in control.',
 		)
 	);
