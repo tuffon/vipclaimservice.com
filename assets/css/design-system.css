@@ -263,3 +263,58 @@
     outline: 3px solid var(--color-gold);
     outline-offset: 3px;
 }
+
+/* =============================================================================
+   COLOR THEME VARIANTS - Phase 10
+   Applied via data-theme attribute on <html>:
+     <html data-theme="charcoal-bold">
+     <html data-theme="oxide-red">
+     <html data-theme="deep-navy">
+
+   Each variant overrides ONLY the charcoal/dark color family.
+   Gold, body text, light backgrounds, and borders remain constant.
+   CSS weight increase is minimal - no duplicate rules, pure custom property cascade.
+   WCAG contrast ratios verified in Plan 10-03.
+   ============================================================================= */
+
+/* Theme: charcoal-bold
+   Emotional frame: restraint, luxury, understated confidence
+   Deepens the default charcoal base to near-black (#1a1a1a range).
+   All dark sections, footer, page headers shift darker.
+   ---------------------------------------------------------------- */
+[data-theme="charcoal-bold"] {
+    --color-charcoal:       #1a1a1a;   /* Primary dark - deepened from #2B2B2B */
+    --color-charcoal-dark:  #0d0d0d;   /* Deepest - page headers, deepest bands */
+    --color-charcoal-mid:   #2a2a2a;   /* Mid dark - subtle differentiation */
+    --color-charcoal-light: #3d3d3d;   /* Light dark - borders, quiet accents */
+    --color-bg-charcoal:    #1a1a1a;   /* Dark section bands (hero, CTA, stats) */
+    --color-bg-dark:        #0d0d0d;   /* Page header background (interior pages) */
+}
+
+/* Theme: oxide-red
+   Emotional frame: advocacy, urgency, "we fight for you"
+   Replaces charcoal with a deep muted red (~#7B2D2D range).
+   Warm and assertive - signals active advocacy.
+   ---------------------------------------------------------------- */
+[data-theme="oxide-red"] {
+    --color-charcoal:       #7B2D2D;   /* Primary dark - deep oxide red */
+    --color-charcoal-dark:  #5C1F1F;   /* Deepest - darkest red shade */
+    --color-charcoal-mid:   #8E3838;   /* Mid - slightly lighter red */
+    --color-charcoal-light: #A84B4B;   /* Light - muted rose for quiet accents */
+    --color-bg-charcoal:    #7B2D2D;   /* Dark section bands */
+    --color-bg-dark:        #5C1F1F;   /* Page header background */
+}
+
+/* Theme: deep-navy
+   Emotional frame: authority, legal-grade institutional trust
+   Replaces charcoal with a deep navy (#1a2744 range).
+   Cool, stable, institutional - signals professional gravitas.
+   ---------------------------------------------------------------- */
+[data-theme="deep-navy"] {
+    --color-charcoal:       #1a2744;   /* Primary dark - deep navy */
+    --color-charcoal-dark:  #0f1a2e;   /* Deepest - darkest navy */
+    --color-charcoal-mid:   #253558;   /* Mid - slightly lighter navy */
+    --color-charcoal-light: #3a4d72;   /* Light - muted blue for quiet accents */
+    --color-bg-charcoal:    #1a2744;   /* Dark section bands */
+    --color-bg-dark:        #0f1a2e;   /* Page header background */
+}
