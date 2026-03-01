@@ -123,3 +123,13 @@ function vip_cleanup_wp_head() {
     remove_filter( 'comment_text_rss', 'wp_staticize_emoji' );
     remove_filter( 'wp_mail', 'wp_staticize_emoji_for_email' );
 }
+
+add_action( 'generate_before_header', 'vip_render_skip_nav', 1 );
+
+function vip_render_skip_nav() {
+    ?>
+    <a class="vip-skip-nav" href="#main">
+        <?php esc_html_e( 'Skip to main content', 'vip-child' ); ?>
+    </a>
+    <?php
+}
