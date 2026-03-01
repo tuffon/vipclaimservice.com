@@ -10,9 +10,9 @@ See: .planning/PROJECT.md (updated 2026-03-01)
 ## Current Position
 
 Phase: 9 of 12 (Structural Correction) — NOT STARTED
-Plan: Not started (run /gsd:define-requirements then /gsd:create-roadmap)
-Status: Milestone v1.1 initialized; defining requirements
-Last activity: 2026-03-01 — Milestone v1.1 Brand Authority Consolidation started
+Plan: Not started — run `/gsd:plan-phase 9`
+Status: Roadmap created; ready to plan Phase 9
+Last activity: 2026-03-01 — v1.1 roadmap created (4 phases, 58 requirements)
 
 Progress: ░░░░░░░░░░ 0% (v1.1 not started)
 
@@ -34,6 +34,15 @@ Progress: ░░░░░░░░░░ 0% (v1.1 not started)
 - Add `define('DISALLOW_FILE_EDIT', true)` to `wp-config.php`
 - Submit `/wp-sitemap.xml` to Google Search Console
 
+### Decision Gate
+
+Phase 11 (Hero & Header) is BLOCKED until Phase 10 (Color Theme System) palette decision is recorded in STATE.md.
+
+After palette selection, add here:
+- **Selected palette:** [charcoal-bold / oxide-red / deep-navy]
+- **Rationale:** [authority / advocacy / restraint / trust framing]
+- **Phase 11 unblocked:** [date]
+
 ### Pending Todos
 
 None.
@@ -45,6 +54,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-03-01 (v1.1 milestone initialized)
-Stopped at: Ready to define requirements
-Resume file: None — run /gsd:define-requirements
+Last session: 2026-03-01 (v1.1 roadmap created)
+Stopped at: Ready to plan Phase 9
+Resume: `/gsd:plan-phase 9`
