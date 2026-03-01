@@ -3,7 +3,7 @@
  * Contact page template — /contact/
  * Sections: page-header → contact-form → click-to-call → fee-transparency → cta-banner
  * HubSpot portal/form IDs are empty placeholders — wired in Phase 7.
- * Phone number placeholder tel:+1XXXXXXXXXX — updated with real number in Phase 6.
+ * Phone number constants come from inc/setup.php (VIP_PHONE_RAW / VIP_PHONE_DISPLAY).
  */
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -41,7 +41,7 @@ get_header();
 	<!-- Click-to-call — direct phone link for mobile visitors -->
 	<section class="vip-section vip-section--white">
 		<div class="vip-container vip-container--narrow" style="text-align:center;">
-			<p>Prefer to call? <a href="tel:+1XXXXXXXXXX" class="vip-link--gold">Call us directly</a></p>
+			<p>Prefer to call? <a href="tel:+1<?php echo esc_attr( VIP_PHONE_RAW ); ?>" class="vip-link--gold">Call us directly</a></p>
 		</div>
 	</section>
 
@@ -62,8 +62,8 @@ get_header();
 		array(
 			'headline'  => 'Prefer to Speak with Someone?',
 			'cta_label' => 'Call Now',
-			'cta_url'   => 'tel:+1XXXXXXXXXX',
-			'subtext'   => 'Available Monday–Friday, 8am–6pm',
+			'cta_url'   => 'tel:+1' . VIP_PHONE_RAW,
+			'subtext'   => VIP_PHONE_DISPLAY . ' — Available Monday–Friday, 8am–6pm',
 		)
 	);
 	?>
