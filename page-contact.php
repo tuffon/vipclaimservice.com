@@ -65,6 +65,45 @@ get_header();
 		</div>
 	</section>
 
+	<?php if ( VIP_GOOGLE_MAPS_EMBED_URL ) : ?>
+	<!-- Google Maps embed (TRST-06 / INTG-04) -->
+	<section class="vip-section vip-section--white vip-contact-map">
+		<div class="vip-container">
+			<iframe
+				src="<?php echo esc_url( VIP_GOOGLE_MAPS_EMBED_URL ); ?>"
+				width="100%"
+				height="400"
+				style="border:0;"
+				allowfullscreen=""
+				loading="lazy"
+				referrerpolicy="no-referrer-when-downgrade"
+				title="VIP Claim Service location on Google Maps"
+			></iframe>
+		</div>
+	</section>
+	<?php else : ?>
+	<!-- Google Maps embed placeholder - populate VIP_GOOGLE_MAPS_EMBED_URL in inc/setup.php -->
+	<section class="vip-section vip-section--white vip-contact-map vip-contact-map--placeholder">
+		<div class="vip-container" style="text-align:center; padding: var(--space-12) 0;">
+			<p style="color: var(--color-text-muted); font-style: italic;">Map embed - populate <code>VIP_GOOGLE_MAPS_EMBED_URL</code> in <code>inc/setup.php</code></p>
+		</div>
+	</section>
+	<?php endif; ?>
+
+	<?php if ( VIP_GBP_URL ) : ?>
+	<!-- Google Business Profile link (TRST-06) -->
+	<section class="vip-section vip-section--white vip-contact-gbp">
+		<div class="vip-container vip-container--narrow" style="text-align:center;">
+			<p class="vip-contact-gbp__text">
+				See our reviews on
+				<a href="<?php echo esc_url( VIP_GBP_URL ); ?>" class="vip-link--gold" target="_blank" rel="noopener noreferrer">
+					Google Business Profile
+				</a>
+			</p>
+		</div>
+	</section>
+	<?php endif; ?>
+
 	<?php
 	// SECT-10 — Fee Transparency
 	get_template_part(
