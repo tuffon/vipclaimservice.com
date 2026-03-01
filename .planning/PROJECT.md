@@ -6,6 +6,8 @@ A professional marketing website for VIP Claim Service, a boutique public adjust
 
 v1.0 (shipped 2026-03-01): Full launch-ready site with 12 modular PHP sections, 8 core pages, 2 CPTs (services + case studies), HubSpot/GTM/GA4/Schema wired, and technical polish complete. Real client content and integration credentials pending.
 
+v1.1 (in progress): Brand Authority Consolidation — fixing structural layout failures, committing to a dominant color position (bold charcoal / oxide red / deep navy test), engineering a premium boutique visual experience with measurable typographic and conversion discipline.
+
 ## Core Value
 
 Generate qualified inbound leads by establishing VIP Claim Service as a credible, trustworthy authority in property claim advocacy — every design choice, content surface, and technical decision serves conversion or trust-building.
@@ -85,14 +87,46 @@ Generate qualified inbound leads by establishing VIP Claim Service as a credible
 - ✓ Accessibility baseline: skip nav, :focus-visible gold ring — v1.0
 - ✓ Google Maps embed + GBP link on Contact (wired, dormant until URLs provided) — v1.0
 
-### Active (v2.0 targets)
+### Active (v1.1 — Brand Authority Consolidation)
 
-- [ ] Activate integrations — client provides HubSpot portal/form IDs, GTM container ID, Maps URL, GBP URL into `inc/setup.php`
+**Phase 9: Structural Correction**
+- [ ] Fix spacing and centering failures site-wide
+- [ ] Fix white-on-white text contrast failures
+- [ ] Fix gold CTA button legibility (text readable without hover)
+- [ ] Normalize section padding system (document desktop + mobile values)
+- [ ] Define and apply consistent max-width container
+- [ ] CTA contrast ratio ≥ 4.5:1 (WCAG AA)
+- [ ] Headline-to-body typographic scale locked at 1.618 ratio
+
+**Phase 10: Color Theme System + Decision Gate**
+- [ ] 3 palette variants as CSS `data-theme` overrides: bold charcoal (~#1a1a1a), oxide red (~#7B2D2D), deep navy (~#1a2744)
+- [ ] Floating theme-switcher UI (toggles `data-theme` on `<html>`, localStorage persistence)
+- [ ] Each variant previewed on: homepage, one service page, contact page
+- [ ] DECISION GATE: one palette selected, documented in STATE.md with rationale, no WCAG failures
+
+**Phase 11: Hero Redesign + Transparent Header**
+- [ ] Full-viewport hero with stock photo (≤200kb WebP, editorial, natural light, negative space for headline)
+- [ ] Transparent header → solid brand color on scroll (40px threshold, 200ms ease, subtle shadow, class toggle only)
+- [ ] Vertical "Our Services" button in hero (rotated 90deg, thin stroke, uppercase, letter-spaced)
+- [ ] LCP measured before and after; regression >300ms requires fix
+
+**Phase 12: Design Elevation + Conversion Discipline**
+- [ ] Typographic system: H1 52px/36px, H2 36px/28px, body 17px/16px, line-height 1.6 body/1.2 headings, max 65–75ch
+- [ ] Section vertical cadence: 120px desktop / 80px mobile
+- [ ] Section rhythm: alternating background bands + subtle rule separators
+- [ ] 3-column promise block (kicker + 1-sentence payoff + equal height)
+- [ ] Button system: primary (solid), ghost (outlined), secondary (text-link)
+- [ ] Micro-interactions: 150–200ms button hover, nav underline slide-in, no heavy motion
+- [ ] CTA placement: above fold, mid-page, bottom — verified across homepage/service/contact pages
+- [ ] Gold used only for CTAs and accent borders (no body text backgrounds, no gradients)
+
+**Pre-launch (client-dependent, not blocked on v1.1):**
+- [ ] Activate integrations — client provides HubSpot portal/form IDs, GTM container ID, Maps URL, GBP URL
 - [ ] Backfill real content: PA license number, testimonials, results data, team photos, association logos
 - [ ] Enable HSTS in `.htaccess` (after SSL confirmed on production)
 - [ ] Add `define('DISALLOW_FILE_EDIT', true)` to `wp-config.php`
 - [ ] Submit sitemap to Google Search Console
-- [ ] WebP image conversion (requires ImageMagick/plugin at hosting layer)
+- [ ] WebP image conversion (ImageMagick/plugin at hosting layer)
 - [ ] Publish first real case study narratives (firm to provide content)
 
 ### Recommended After v1.0 Launch
@@ -159,4 +193,4 @@ Generate qualified inbound leads by establishing VIP Claim Service as a credible
 | `generate_do_attr()` wrappers required in all page templates | GP `.site-content` has `display:flex`; omitting wrappers renders sections as horizontal row | ✓ Good — documented in MEMORY.md for all future templates |
 
 ---
-*Last updated: 2026-03-01 after v1.0 milestone*
+*Last updated: 2026-03-01 after v1.1 milestone start*
