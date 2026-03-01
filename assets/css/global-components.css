@@ -47,6 +47,47 @@
     background-color: rgba(255, 255, 255, 0.12);
 }
 
+/* -- Header Transition Layer
+   Home: transparent over hero at top, transitions to brand color after scroll.
+   Sitewide: sticky nav remains visible while scrolling.
+   -------------------------------------------------------------------- */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--color-bg-dark);
+    transition: background-color 200ms ease, box-shadow 200ms ease;
+}
+
+.home .site-header {
+    position: fixed;
+    left: 0;
+    right: 0;
+    background-color: transparent;
+    box-shadow: none;
+}
+
+.home.vip-header-scrolled .site-header {
+    background-color: var(--color-bg-dark);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.main-navigation .main-nav ul li a,
+.main-navigation .menu-toggle {
+    color: var(--color-text-light);
+}
+
+.home:not(.vip-header-scrolled) .main-navigation .main-nav ul li a,
+.home:not(.vip-header-scrolled) .main-navigation .menu-toggle {
+    color: var(--color-text-light);
+}
+
+.vip-header-scrolled .main-navigation .main-nav ul li a,
+.vip-header-scrolled .main-navigation .menu-toggle {
+    color: var(--color-text-light);
+}
+
 /* -- Trust Bar (GLOB-04)
    Rendered by vip_render_trust_bar() via generate_after_header at priority 7.
    Appears below header, above page content. Not sticky - scrolls with page.

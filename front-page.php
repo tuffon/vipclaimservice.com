@@ -50,14 +50,37 @@ get_template_part(
 	)
 );
 
-// SECT-03 — Services Grid (auto-queries vip_service CPT)
-get_template_part(
-	'template-parts/sections/services-grid',
-	null,
-	array(
-		'headline' => 'We Handle Every Type of Property Damage Claim',
-	)
-);
+?>
+
+<!-- Home Claims Layout: left narrative + right 2x2 image-link cards -->
+<section class="vip-section vip-section--white vip-home-claims">
+	<div class="vip-container">
+		<div class="vip-home-claims__layout">
+			<div class="vip-home-claims__intro">
+				<h2 class="vip-section-heading">What We Fight For in Every Claim</h2>
+				<p>When your property is damaged, you need an advocate who knows how to document loss, challenge low offers, and push for the full settlement your policy allows. Our team handles the strategy, paperwork, and negotiation while you focus on recovery.</p>
+				<p>Explore the claim types we handle most often:</p>
+			</div>
+
+			<div class="vip-home-claims__grid">
+				<a class="vip-home-claims__card vip-home-claims__card--water" href="/services/water-damage-claims/">
+					<span>Water Damage Claims</span>
+				</a>
+				<a class="vip-home-claims__card vip-home-claims__card--fire" href="/services/fire-damage-claims/">
+					<span>Fire Damage Claims</span>
+				</a>
+				<a class="vip-home-claims__card vip-home-claims__card--storm" href="/services/storm-wind-damage-claims/">
+					<span>Storm & Wind Claims</span>
+				</a>
+				<a class="vip-home-claims__card vip-home-claims__card--mold" href="/services/mold-damage-claims/">
+					<span>Mold Damage Claims</span>
+				</a>
+			</div>
+		</div>
+	</div>
+</section>
+
+<?php
 
 // SECT-04 — Process Steps
 get_template_part(

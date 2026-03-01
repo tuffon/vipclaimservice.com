@@ -52,11 +52,16 @@
 
 .vip-section-hero {
     position: relative;
-    min-height: 60vh;
+    min-height: 100vh;
     display: flex;
     align-items: center;
     padding-top: var(--section-py-sm);
     padding-bottom: var(--section-py-sm);
+    background-image:
+        linear-gradient(rgba(20, 20, 20, 0.58), rgba(20, 20, 20, 0.58)),
+        url('https://images.unsplash.com/photo-1465800872432-68c2fceb4f45?auto=format&fit=crop&w=2200&q=80');
+    background-size: cover;
+    background-position: center;
 }
 
 @media (min-width: 768px) {
@@ -110,6 +115,79 @@
 .vip-section-hero__cta {
     font-size: var(--text-lg);
     padding: var(--space-4) var(--space-8);
+}
+
+/* Home-only claims composition: narrative left, image-link cards right */
+.vip-home-claims__layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
+    align-items: start;
+}
+
+@media (min-width: 1024px) {
+    .vip-home-claims__layout {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: var(--space-12);
+    }
+}
+
+.vip-home-claims__intro p {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+    margin: 0 0 var(--space-4);
+    max-width: 60ch;
+}
+
+.vip-home-claims__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-4);
+}
+
+.vip-home-claims__card {
+    position: relative;
+    min-height: 200px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    text-decoration: none;
+    padding: var(--space-4);
+    background-size: cover;
+    background-position: center;
+    isolation: isolate;
+}
+
+.vip-home-claims__card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.05) 20%, rgba(0, 0, 0, 0.72) 100%);
+    z-index: -1;
+}
+
+.vip-home-claims__card span {
+    color: var(--color-text-light);
+    font-family: var(--font-heading);
+    font-size: var(--text-lg);
+    line-height: var(--leading-snug);
+}
+
+.vip-home-claims__card--water {
+    background-image: url('https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1200&q=80');
+}
+
+.vip-home-claims__card--fire {
+    background-image: url('https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=1200&q=80');
+}
+
+.vip-home-claims__card--storm {
+    background-image: url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=80');
+}
+
+.vip-home-claims__card--mold {
+    background-image: url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80');
 }
 
 
@@ -710,9 +788,16 @@
    ========================================================================== */
 
 .vip-page-header {
-    background: var(--color-bg-dark);
+    background-image:
+        linear-gradient(rgba(17, 17, 17, 0.64), rgba(17, 17, 17, 0.64)),
+        url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2000&q=80');
+    background-size: cover;
+    background-position: center;
     padding: var(--space-16) 0;
     text-align: center;
+    min-height: 42vh;
+    display: flex;
+    align-items: center;
 }
 
 .vip-page-header__title {
