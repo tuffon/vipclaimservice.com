@@ -24,6 +24,10 @@ require_once get_stylesheet_directory() . '/inc/cpt-services.php';
 require_once get_stylesheet_directory() . '/inc/data-seed.php';
 require_once get_stylesheet_directory() . '/inc/meta-service.php';
 
+// -- Phase 6+ Module Includes ------------------------------------------------
+require_once get_stylesheet_directory() . '/inc/cpt-case-studies.php';
+require_once get_stylesheet_directory() . '/inc/meta-case-study.php';
+
 /**
  * Enqueue parent and child stylesheets.
  * Design system CSS and typography CSS added in Plan 01-02.
@@ -86,11 +90,19 @@ function vip_enqueue_styles() {
         true
     );
 
-    // 6. Child theme stylesheet (last in chain - wins cascade)
+    // 6. Section library - reusable section template part styles (requires global components)
+    wp_enqueue_style(
+        'vip-sections',
+        get_stylesheet_directory_uri() . '/assets/css/sections.css',
+        [ 'vip-global-components' ],
+        $child_version
+    );
+
+    // 7. Child theme stylesheet (last in chain - wins cascade)
     wp_enqueue_style(
         'child-style',
         get_stylesheet_uri(),
-        [ 'vip-global-components' ],
+        [ 'vip-sections' ],
         $child_version
     );
 }
