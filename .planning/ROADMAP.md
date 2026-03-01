@@ -70,7 +70,13 @@ Plans:
 
 **DECISION GATE:** Phase 11 is blocked until the palette selection is recorded in STATE.md.
 
-**Plans:** TBD — run `/gsd:plan-phase 10`
+**Plans:** 2/4 (decision deferred)
+
+Plans:
+- [x] 10-01: CSS palette variants (`charcoal-bold`, `oxide-red`, `deep-navy`)
+- [x] 10-02: Admin-only dev theme switcher with localStorage persistence
+- [ ] 10-03: WCAG audit + palette decision gate (selection deferred)
+- [ ] 10-04: Microcopy tone alignment audit (depends on selected palette)
 
 ---
 
@@ -123,4 +129,4 @@ Plans:
 ---
 
 *Roadmap created: 2026-03-01*
-*Last updated: 2026-03-01 — Phase 9 complete; Phase 10 planned*
+*Last updated: 2026-03-01 — Phase 10 in progress; palette decision deferred*
