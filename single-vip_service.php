@@ -36,11 +36,48 @@ while ( have_posts() ) :
             </div>
         </section>
 
-        <!-- 3. Process Steps (Phase 4: SECT-04) ------------------------ -->
-        <!-- TODO Phase 4: get_template_part('template-parts/sections/process-steps', null, $args) -->
+        <!-- 3. Process Steps (SECT-04) --------------------------------- -->
+        <?php
+        get_template_part(
+            'template-parts/sections/process-steps',
+            null,
+            array(
+                'headline' => 'How We Handle Your Claim',
+                'steps'    => array(
+                    array(
+                        'title'       => 'Free Claim Review',
+                        'description' => 'We evaluate your existing settlement offer at no cost to you. No obligation.',
+                    ),
+                    array(
+                        'title'       => 'Documentation & Analysis',
+                        'description' => 'Our team gathers all evidence — photos, reports, contractor estimates — to build your case.',
+                    ),
+                    array(
+                        'title'       => 'Negotiation with Your Insurer',
+                        'description' => 'We negotiate directly with the insurance company on your behalf using your documentation.',
+                    ),
+                    array(
+                        'title'       => 'Improved Settlement Paid to You',
+                        'description' => 'Once the insurer agrees to a higher settlement, funds are paid directly to you.',
+                    ),
+                ),
+            )
+        );
+        ?>
 
-        <!-- 4. Outcome Contrast (Phase 4: SECT-11) ---------------------- -->
-        <!-- TODO Phase 4: get_template_part('template-parts/sections/outcome-contrast', null, $args) -->
+        <!-- 4. Outcome Contrast (SECT-11) ------------------------------- -->
+        <?php
+        get_template_part(
+            'template-parts/sections/outcome-contrast',
+            null,
+            array(
+                'before_headline' => 'Without VIP Claim Service',
+                'before_body'     => '<p>Many policyholders accept the insurer\'s first offer, unaware they may be entitled to significantly more. You handle the paperwork, negotiation, and back-and-forth alone — often while managing repairs and daily disruptions.</p>',
+                'after_headline'  => 'With VIP Claim Service',
+                'after_body'      => '<p>Our licensed public adjusters manage every detail of your claim. We document the full scope of damage, negotiate aggressively, and keep you informed — so you can focus on getting your life back to normal.</p>',
+            )
+        );
+        ?>
 
         <!-- 5. Inline Testimonial -------------------------------------- -->
         <?php
@@ -62,14 +99,19 @@ while ( have_posts() ) :
         <?php endif; ?>
 
         <!-- 6. CTA ----------------------------------------------------- -->
-        <section class="vip-service-single__cta vip-section">
-            <div class="vip-container vip-container--narrow" style="text-align:center;">
-                <p class="vip-service-single__cta-lead">Not sure if you&rsquo;re getting a fair settlement?</p>
-                <h2 class="vip-service-single__cta-headline">Get Your Free Claim Review</h2>
-                <p class="vip-service-single__cta-reassurance">No obligation. Confidential. No upfront cost. You remain in control.</p>
-                <a href="/contact/" class="vip-btn vip-btn--gold">Schedule Your Free Consultation</a>
-            </div>
-        </section>
+        <?php
+        get_template_part(
+            'template-parts/sections/cta-banner',
+            null,
+            array(
+                'headline'      => 'Get Your Free Claim Review',
+                'subtext'       => 'Not sure if you\'re getting a fair settlement? No obligation. No upfront cost. You only pay if we increase your settlement.',
+                'cta_label'     => 'Get Your Free Claim Review',
+                'cta_url'       => '/contact/',
+                'response_time' => 'We respond to all inquiries within 24 hours.',
+            )
+        );
+        ?>
 
     </div><!-- .vip-service-single -->
 

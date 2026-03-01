@@ -64,8 +64,11 @@ get_header();
 		'template-parts/sections/cta-banner',
 		null,
 		array(
-			'headline'  => 'Start With a Free Claim Review',
-			'cta_label' => 'Get Your Free Review',
+			'headline'      => 'Start With a Free Claim Review',
+			'subtext'       => 'No obligation. No upfront cost. You only pay if we increase your settlement.',
+			'cta_label'     => 'Get Your Free Claim Review',
+			'cta_url'       => '/contact/',
+			'response_time' => 'We respond to all inquiries within 24 hours.',
 		)
 	);
 	?>

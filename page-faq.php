@@ -38,7 +38,13 @@ get_header();
 		get_template_part(
 			'template-parts/sections/cta-banner',
 			null,
-			array()
+			array(
+				'headline'      => 'Still Have Questions? Let\'s Talk.',
+				'subtext'       => 'No obligation. No upfront cost. You only pay if we increase your settlement.',
+				'cta_label'     => 'Get Your Free Claim Review',
+				'cta_url'       => '/contact/',
+				'response_time' => 'We respond to all inquiries within 24 hours.',
+			)
 		);
 		?>
 
