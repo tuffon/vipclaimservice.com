@@ -27,7 +27,7 @@ Full details: [milestones/v1.0-ROADMAP.md](milestones/v1.0-ROADMAP.md)
 
 ## v1.1 Brand Authority Consolidation
 
-- [ ] Phase 9: Structural Correction
+- [x] Phase 9: Structural Correction
 - [ ] Phase 10: Color Theme System + Decision Gate *(blocks Phase 11)*
 - [ ] Phase 11: Hero & Header
 - [ ] Phase 12: Design Elevation + Visual Restraint
@@ -47,7 +47,11 @@ Full details: [milestones/v1.0-ROADMAP.md](milestones/v1.0-ROADMAP.md)
 4. Gold CTA button text contrast ratio ≥ 4.5:1 verified against button background at rest
 5. H1/H2 headings measurably larger than body text at ≥ 1.618× scale ratio; headline zone hierarchy is visually dominant
 
-**Plans:** TBD — run `/gsd:plan-phase 9`
+**Plans:** 2/2
+
+Plans:
+- [x] 09-01: Structural baseline fixes (tokens + layout constraints)
+- [x] 09-02: Heading scale + contrast documentation + visual checkpoint
 
 ---
 
@@ -119,4 +123,4 @@ Full details: [milestones/v1.0-ROADMAP.md](milestones/v1.0-ROADMAP.md)
 ---
 
 *Roadmap created: 2026-03-01*
-*Last updated: 2026-03-01 — v1.1 roadmap created (4 phases, 58 requirements)*
+*Last updated: 2026-03-01 — Phase 9 complete; Phase 10 planned*
