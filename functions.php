@@ -90,6 +90,15 @@ function vip_enqueue_styles() {
         true
     );
 
+    // HubSpot Form SDK initialisation (INTG-02) - lazy loads SDK only when form containers are present.
+    wp_enqueue_script(
+        'vip-hubspot-forms',
+        get_stylesheet_directory_uri() . '/assets/js/hubspot-forms.js',
+        [],
+        $child_version,
+        true
+    );
+
     // 6. Section library - reusable section template part styles (requires global components)
     wp_enqueue_style(
         'vip-sections',
