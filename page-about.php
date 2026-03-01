@@ -18,7 +18,7 @@ get_header();
 	<div class="vip-page-header">
 		<div class="vip-container">
 			<h1 class="vip-page-header__title">About VIP Claim Service</h1>
-			<p class="vip-page-header__sub">Licensed public adjusters fighting for fair property damage settlements across Pennsylvania.</p>
+			<p class="vip-page-header__sub">When you file a property damage claim, the insurance company sends their own adjuster. You deserve one too.</p>
 		</div>
 	</div>
 

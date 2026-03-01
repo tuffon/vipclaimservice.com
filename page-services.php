@@ -19,7 +19,7 @@ get_header();
 	<div class="vip-page-header">
 		<div class="vip-container">
 			<h1 class="vip-page-header__title">Our Services</h1>
-			<p class="vip-page-header__sub">We handle all types of property damage claims — from initial review to final settlement.</p>
+			<p class="vip-page-header__sub">Whether your home suffered water, fire, storm, or mold damage — you shouldn&rsquo;t have to face the insurance company alone.</p>
 		</div>
 	</div>
 
