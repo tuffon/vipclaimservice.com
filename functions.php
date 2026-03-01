@@ -31,6 +31,10 @@ require_once get_stylesheet_directory() . '/inc/meta-case-study.php';
 // -- Phase 7+ Module Includes ------------------------------------------------
 require_once get_stylesheet_directory() . '/inc/schema.php';
 
+// -- Phase 8: Security hardening -----------------------------------------------
+add_filter( 'xmlrpc_enabled', '__return_false' );
+add_filter( 'the_generator', '__return_empty_string' );
+
 /**
  * Enqueue parent and child stylesheets.
  * Design system CSS and typography CSS added in Plan 01-02.
