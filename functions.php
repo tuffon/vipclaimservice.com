@@ -35,6 +35,34 @@ require_once get_stylesheet_directory() . '/inc/schema.php';
 add_filter( 'xmlrpc_enabled', '__return_false' );
 add_filter( 'the_generator', '__return_empty_string' );
 
+// -- Phase 8: Sitemap + Robots.txt (TECH-03) -----------------------------------
+
+// Ensure WordPress sitemap is enabled (default: true in WP 5.5+)
+add_filter( 'wp_sitemaps_enabled', '__return_true' );
+
+// Remove user sitemap - marketing site has no public author pages
+add_filter( 'wp_sitemaps_add_provider', 'vip_configure_sitemap_providers', 10, 2 );
+
+function vip_configure_sitemap_providers( $provider, $name ) {
+    // Remove user/author sitemap - no public author pages on this site
+    if ( 'users' === $name ) {
+        return false;
+    }
+    return $provider;
+}
+
+// Add Sitemap: directive to robots.txt (critical for Google Search Console)
+add_filter( 'robots_txt', 'vip_add_sitemap_to_robots', 10, 2 );
+
+function vip_add_sitemap_to_robots( $output, $public ) {
+    if ( '1' !== $public ) {
+        return $output;
+    }
+    $sitemap_url = home_url( '/wp-sitemap.xml' );
+    $output     .= "\nSitemap: " . esc_url( $sitemap_url ) . "\n";
+    return $output;
+}
+
 /**
  * Enqueue parent and child stylesheets.
  * Design system CSS and typography CSS added in Plan 01-02.
