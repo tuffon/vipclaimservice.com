@@ -137,7 +137,7 @@ Plans:
 - [x] 06-01: Phone wiring + team bios (placeholder) + recognition items on About page
 - [x] 06-02: Case study CPT + meta box + single template (TRST-07)
 - [x] 06-03: CTA framing audit + response-time signals + risk reversal + calendar link + contact social proof
-- [ ] 06-04: Reassurance microcopy audit + empathy-first copy + outcome contrast confirmation + checkpoint (checkpoint pending)
+- [x] 06-04: Reassurance microcopy audit + empathy-first copy + outcome contrast confirmation + checkpoint
 
 ---
 
@@ -153,12 +153,12 @@ Plans:
   5. Google Maps embed and Google reviews reference are live on the Contact page
 **Research**: Likely — HubSpot WordPress plugin current behavior, GA4 + GTM setup patterns in 2026, schema rich result eligibility status (Google has modified FAQPage and Review eligibility in recent years)
 **Research topics**: HubSpot plugin slug and form embed JS SDK current API, GA4 measurement protocol and GTM data layer setup 2026, Google Rich Results eligibility for Review and FAQPage schema, HubSpot script async/defer loading to protect Core Web Vitals
-**Plans**: TBD (~3 plans)
+**Plans**: 3/3
 
 Plans:
-- [ ] 07-01: HubSpot tracking code + form embeds (async load, CWV-safe)
-- [ ] 07-02: GA4 + GTM setup + tag configuration
-- [ ] 07-03: Schema.org markup (LocalBusiness, FAQPage, Review) + Google Business Profile integration
+- [ ] 07-01: HubSpot tracking snippet + Form SDK v2 initialisation (INTG-01, INTG-02)
+- [ ] 07-02: Schema.org LocalBusiness + FAQPage JSON-LD (TECH-01)
+- [ ] 07-03: GTM head/body snippets + Google Maps + GBP link on Contact page + checkpoint (INTG-03, INTG-04, TRST-06)
 
 ---
 
@@ -198,6 +198,6 @@ Plans:
 | 3. Content Architecture & CPT | 3/3 | Complete | 2026-02-28 |
 | 4. Modular Section Library | 0/3 | Not started | — |
 | 5. Core Page Templates | 3/3 | Complete | 2026-02-28 |
-| 6. Trust & Conversion Implementation | 3/4 | In progress | 2026-03-01 |
-| 7. Integrations | 0/3 | Not started | — |
+| 6. Trust & Conversion Implementation | 4/4 | Complete | 2026-03-01 |
+| 7. Integrations | 0/3 | Planned — ready to execute | — |
 | 8. Technical Polish & Launch Prep | 0/4 | Not started | — |
