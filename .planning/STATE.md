@@ -5,16 +5,16 @@
 See: .planning/PROJECT.md (updated 2026-02-27)
 
 **Core value:** Generate qualified inbound leads by establishing VIP Claim Service as a credible, trustworthy authority in property claim advocacy
-**Current focus:** Phase 6 — Trust & Credibility (Phase 5 complete)
+**Current focus:** Phase 6 — Trust & Conversion (06-04 checkpoint pending)
 
 ## Current Position
 
-Phase: 5 of 8 (Core Page Templates) — COMPLETE
-Plan: 3/3 complete (05-01, 05-02, 05-03 all done)
-Status: Phase 5 complete — ready for Phase 6
-Last activity: 2026-02-28 — 05-03 checkpoint resolved (user approved visual verification); Phase 5 complete
+Phase: 6 of 8 (Trust & Conversion Implementation) — IN PROGRESS
+Plan: 3/4 complete (06-01, 06-02, 06-03 complete; 06-04 at human checkpoint)
+Status: Awaiting 06-04 visual checkpoint approval to close Phase 6
+Last activity: 2026-03-01 — Implemented Phase 6 Wave 1 + 06-03 + 06-04 copy updates
 
-Progress: ██████░░░░ 63% (Phase 5 complete: 3 plans; Phases 1–5 done: ~13 plans total)
+Progress: ███████░░░ 75% (Phases 1–5 complete; Phase 6 implementation complete except checkpoint sign-off)
 
 ## Performance Metrics
 
@@ -71,11 +71,10 @@ None yet.
 
 - **Phase 7 research flag**: HubSpot embed API, GA4 setup patterns in 2026, and schema rich result eligibility need research before Phase 7 planning
 - **Content dependency**: Firm must provide license numbers, real testimonials, results data, team photos, and association membership details before Phase 6 can complete
-- **Phase 6 content**: page-testimonials.php has 6 placeholder testimonials — replace with real client quotes in Phase 6
-- **Phase 6 content**: page-contact.php uses tel:+1XXXXXXXXXX placeholder — replace with real phone number in Phase 6
+- **Phase 6 checkpoint**: 06-04 requires human visual verification approval before phase closure
 
 ## Session Continuity
 
-Last session: 2026-02-28T15:30:00Z (Phase 5 completion — 05-03 SUMMARY created)
-Stopped at: Phase 5 complete — all 3 plans done; ready to begin Phase 6
-Resume file: None — begin .planning/phases/06-trust-credibility/ (next phase)
+Last session: 2026-03-01 (Phase 6 execution — plans 06-01 through 06-03 completed)
+Stopped at: 06-04 checkpoint gate pending human approval
+Resume file: None — complete 06-04 checkpoint verification and mark Phase 6 done

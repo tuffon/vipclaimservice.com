@@ -131,13 +131,13 @@ Plans:
   4. All primary CTA buttons carry consistent zero-risk framing, consultation scheduling paths (phone/form/calendar slot), and a specific response-time trust signal
   5. Reassurance microcopy pattern ("No obligation. Confidential. No upfront cost. You remain in control.") is present at every form and CTA point across all pages
 **Research**: Unlikely — content and copy work applying patterns established in Phases 4–5
-**Plans**: TBD (~4 plans)
+**Plans**: 4/4
 
 Plans:
-- [ ] 06-01: Content population — license numbers, association logos, results data, team bios on About page
-- [ ] 06-02: Static testimonials + case study template + social proof placement on service pages
-- [ ] 06-03: CTA framing audit + consultation scheduling copy + response-time signals across all CTAs
-- [ ] 06-04: Reassurance microcopy layer + outcome contrast pattern application + empathy-first copy audit
+- [x] 06-01: Phone wiring + team bios (placeholder) + recognition items on About page
+- [x] 06-02: Case study CPT + meta box + single template (TRST-07)
+- [x] 06-03: CTA framing audit + response-time signals + risk reversal + calendar link + contact social proof
+- [ ] 06-04: Reassurance microcopy audit + empathy-first copy + outcome contrast confirmation + checkpoint (checkpoint pending)
 
 ---
 
@@ -198,6 +198,6 @@ Plans:
 | 3. Content Architecture & CPT | 3/3 | Complete | 2026-02-28 |
 | 4. Modular Section Library | 0/3 | Not started | — |
 | 5. Core Page Templates | 3/3 | Complete | 2026-02-28 |
-| 6. Trust & Conversion Implementation | 0/4 | Not started | — |
+| 6. Trust & Conversion Implementation | 3/4 | In progress | 2026-03-01 |
 | 7. Integrations | 0/3 | Not started | — |
 | 8. Technical Polish & Launch Prep | 0/4 | Not started | — |
