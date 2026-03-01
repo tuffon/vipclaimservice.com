@@ -45,3 +45,15 @@ function vip_render_trust_bar() {
     </div>
     <?php
 }
+
+add_action( 'wp_head', 'vip_render_hubspot_tracking', 5 );
+
+function vip_render_hubspot_tracking() {
+    if ( ! VIP_HUBSPOT_PORTAL_ID ) {
+        return;
+    }
+    ?>
+    <!-- HubSpot Tracking Code (INTG-01) -->
+    <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/<?php echo esc_attr( VIP_HUBSPOT_PORTAL_ID ); ?>.js"></script>
+    <?php
+}
