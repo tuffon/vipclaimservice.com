@@ -28,6 +28,9 @@ require_once get_stylesheet_directory() . '/inc/meta-service.php';
 require_once get_stylesheet_directory() . '/inc/cpt-case-studies.php';
 require_once get_stylesheet_directory() . '/inc/meta-case-study.php';
 
+// -- Phase 7+ Module Includes ------------------------------------------------
+require_once get_stylesheet_directory() . '/inc/schema.php';
+
 /**
  * Enqueue parent and child stylesheets.
  * Design system CSS and typography CSS added in Plan 01-02.
