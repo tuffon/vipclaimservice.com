@@ -156,9 +156,9 @@ Plans:
 **Plans**: 3/3
 
 Plans:
-- [ ] 07-01: HubSpot tracking snippet + Form SDK v2 initialisation (INTG-01, INTG-02)
-- [ ] 07-02: Schema.org LocalBusiness + FAQPage JSON-LD (TECH-01)
-- [ ] 07-03: GTM head/body snippets + Google Maps + GBP link on Contact page + checkpoint (INTG-03, INTG-04, TRST-06)
+- [x] 07-01: HubSpot tracking snippet + Form SDK v2 initialisation (INTG-01, INTG-02)
+- [x] 07-02: Schema.org LocalBusiness + FAQPage JSON-LD (TECH-01)
+- [x] 07-03: GTM head/body snippets + Google Maps + GBP link on Contact page + checkpoint (INTG-03, INTG-04, TRST-06)
 
 ---
 
@@ -173,13 +173,13 @@ Plans:
   4. All images are served in WebP format with lazy loading (verified via browser devtools network panel)
   5. XML sitemap is accessible and includes all key pages; robots.txt correctly allows crawling of all public pages
 **Research**: Unlikely — standard WordPress optimization and security checklist
-**Plans**: TBD (~3–4 plans)
+**Plans**: 4/4
 
 Plans:
-- [ ] 08-01: Image optimization (WebP conversion, lazy loading, image dimensions)
-- [ ] 08-02: Core Web Vitals optimization (HubSpot load timing, render-blocking resources, CLS fixes)
-- [ ] 08-03: Accessibility audit + fixes (WCAG 2.1 AA)
-- [ ] 08-04: Security hardening + caching + sitemap/robots.txt + pre-launch checklist
+- [ ] 08-01: Google Fonts preconnect + wp_head cleanup (TECH-07)
+- [ ] 08-02: Security hardening — .htaccess headers + gzip + browser caching + xmlrpc disable (TECH-04, TECH-05, TECH-06)
+- [ ] 08-03: Accessibility — skip nav + focus-visible styles (TECH-08)
+- [ ] 08-04: Sitemap + robots.txt + pre-launch checkpoint (TECH-03, TECH-07)
 
 ---
 
@@ -199,5 +199,5 @@ Plans:
 | 4. Modular Section Library | 0/3 | Not started | — |
 | 5. Core Page Templates | 3/3 | Complete | 2026-02-28 |
 | 6. Trust & Conversion Implementation | 4/4 | Complete | 2026-03-01 |
-| 7. Integrations | 0/3 | Planned — ready to execute | — |
-| 8. Technical Polish & Launch Prep | 0/4 | Not started | — |
+| 7. Integrations | 3/3 | Complete | 2026-03-01 |
+| 8. Technical Polish & Launch Prep | 0/4 | Planned — ready to execute | — |

@@ -5,16 +5,16 @@
 See: .planning/PROJECT.md (updated 2026-02-27)
 
 **Core value:** Generate qualified inbound leads by establishing VIP Claim Service as a credible, trustworthy authority in property claim advocacy
-**Current focus:** Phase 7 — Integrations (planned, ready to execute)
+**Current focus:** Phase 8 — Technical Polish & Launch Prep (planned, ready to execute)
 
 ## Current Position
 
-Phase: 7 of 8 (Integrations) — READY
-Plan: 0/3 complete (07-01 through 07-03 planned)
-Status: Phase 6 completed with approved checkpoint; Phase 7 ready to execute
-Last activity: 2026-03-01 — Phase 6 closed (06-04 checkpoint approved)
+Phase: 8 of 8 (Technical Polish & Launch Prep) — READY
+Plan: 0/4 complete (08-01 through 08-04 planned)
+Status: Phase 7 completed with approved checkpoint; Phase 8 ready to execute
+Last activity: 2026-03-01 — Phase 7 closed (07-03 checkpoint approved)
 
-Progress: ████████░░ 82% (Phases 1–6 complete; Phase 7 planned)
+Progress: █████████░ 92% (Phases 1–7 complete; Phase 8 planned)
 
 ## Performance Metrics
 
@@ -66,6 +66,11 @@ Recent decisions affecting current work:
 - **Phase 7 (07-02)**: FAQPage schema implemented for content crawling — Google restricted rich results for standard business sites (2023); Review schema intentionally omitted (first-party reviews not eligible for rich results per Google 2023 policy)
 - **Phase 7 (07-03)**: GTM head snippet via wp_head priority 1; noscript via wp_body_open (GP supports this hook); GA4 configured inside GTM — no separate GA4 snippet needed in theme
 - **Phase 7**: All integration IDs (HubSpot portal/form, GTM container, Maps embed URL, GBP URL) are empty string constants in inc/setup.php — code wired but dormant until client provides real values
+- **Phase 8 (08-01)**: Google Fonts preconnect hints at wp_head priority 1; wp_head cleanup (emoji, wlwmanifest, rsd_link, shortlink, wp_generator) via after_setup_theme
+- **Phase 8 (08-02)**: CSP intentionally omitted from .htaccess (HubSpot/GTM/GA4/Fonts require complex allowlists); HSTS included but commented — enable only after SSL confirmed
+- **Phase 8 (08-03)**: Skip nav targets #main (GP's native main element ID); :focus-visible ring uses var(--color-gold) at 3px offset; blog thumbnails already have lazy loading via WP 5.5+ built-in
+- **Phase 8 (08-04)**: WordPress built-in sitemap (/wp-sitemap.xml); users sitemap provider excluded; robots_txt filter adds Sitemap: directive only when site is public (prevents dev leakage)
+- **Phase 8**: WebP requires server-side ImageMagick or a plugin — not implementable in pure theme code; DISALLOW_FILE_EDIT must go in wp-config.php (documented as pre-launch checklist item)
 
 ### Pending Todos
 
@@ -78,6 +83,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-01 (Phase 6 execution closure complete)
-Stopped at: Phase 7 planned and ready
-Resume file: None — run /gsd:execute-phase 7
+Last session: 2026-03-01 (Phase 7 execution complete; Phase 8 planned)
+Stopped at: Phase 8 planned and ready
+Resume file: None — run /gsd:execute-phase 8
