@@ -88,3 +88,12 @@ function vip_render_gtm_body() {
     <!-- End Google Tag Manager (noscript) -->
     <?php
 }
+
+add_action( 'wp_head', 'vip_render_performance_hints', 1 );
+
+function vip_render_performance_hints() {
+    ?>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <?php
+}
