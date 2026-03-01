@@ -4,115 +4,137 @@
 
 A professional marketing website for VIP Claim Service, a boutique public adjusting firm handling both residential and commercial property claims. The site serves as the firm's primary inbound lead generation and credibility platform, built on WordPress with a GeneratePress child theme using modular, component-based architecture. The design follows a modern editorial aesthetic — charcoal base, champagne gold accents, serif/sans-serif typography pairing — positioned to feel confident, understated, and boutique.
 
+v1.0 (shipped 2026-03-01): Full launch-ready site with 12 modular PHP sections, 8 core pages, 2 CPTs (services + case studies), HubSpot/GTM/GA4/Schema wired, and technical polish complete. Real client content and integration credentials pending.
+
 ## Core Value
 
 Generate qualified inbound leads by establishing VIP Claim Service as a credible, trustworthy authority in property claim advocacy — every design choice, content surface, and technical decision serves conversion or trust-building.
 
 ## Requirements
 
-### Validated
-
-(None yet — ship to validate)
-
-### Active
+### Validated (v1.0)
 
 **Theme & Design System**
-- [ ] GeneratePress parent theme with custom child theme architecture
-- [ ] Design system: deep charcoal base (#2B2B2B range), champagne gold accent applied sparingly (dividers, icons, hover states, micro-details)
-- [ ] Typography: clean sans-serif body font + refined serif headings
-- [ ] Alternating section backgrounds (soft warm neutrals / white) for visual rhythm
-- [ ] Generous whitespace, premium editorial feel
-- [ ] Full responsiveness across mobile, tablet, and desktop
-- [ ] Sticky header with CTA button
-- [ ] Click-to-call on mobile
+- ✓ GeneratePress parent theme with custom child theme architecture — v1.0
+- ✓ Design system: charcoal base, champagne gold accent via CSS custom properties — v1.0
+- ✓ Typography: Playfair Display headings + DM Sans body — v1.0
+- ✓ Alternating section backgrounds for visual rhythm — v1.0
+- ✓ Full responsiveness across mobile, tablet, desktop — v1.0
+- ✓ Sticky header with CTA button — v1.0
+- ✓ Click-to-call on mobile — v1.0
 
-**Modular Page Sections (Reusable Components)**
-- [ ] Hero section (full-width, dark overlay, headline, subhead, CTA)
-- [ ] Intro / value proposition block
-- [ ] Services grid (icon + title + excerpt, links to service singles)
-- [ ] Process steps (numbered visual walkthrough)
-- [ ] Testimonials carousel/grid
-- [ ] Stats/results bar (claims handled, dollars recovered, years experience)
-- [ ] CTA banner (conversion block for use between sections)
-- [ ] Latest blog posts section
-- [ ] Trust signals bar (licenses, certifications, associations)
-- [ ] Contact form section (inline HubSpot embed)
-- [ ] Multi-column footer (contact info, navigation, legal)
+**Modular Page Sections (12 reusable template parts)**
+- ✓ Hero section — v1.0
+- ✓ Intro / value proposition block — v1.0
+- ✓ Services grid (CPT-driven) — v1.0
+- ✓ Process steps (numbered, $args-driven) — v1.0
+- ✓ Testimonials block with full attribution — v1.0
+- ✓ Stats/results bar — v1.0
+- ✓ CTA banner (composable, zero-risk framing) — v1.0
+- ✓ Latest blog posts section — v1.0
+- ✓ Trust signals bar (license, certifications, associations) — v1.0 (placeholder content)
+- ✓ Contact form section (HubSpot embed container) — v1.0
+- ✓ Fee transparency explainer block — v1.0
+- ✓ Outcome contrast block — v1.0
+- ✓ Recognition / media placeholder — v1.0
 
 **Core Pages**
-- [ ] Custom homepage template composed of modular sections
-- [ ] About page (firm story, values, team — static content at launch)
-- [ ] Services overview page (grid linking to individual service pages)
-- [ ] Our Process page (step-by-step claim handling walkthrough)
-- [ ] Testimonials page (static testimonials block at launch)
-- [ ] FAQ page (block content, not CPT — structured Q&A)
-- [ ] Areas Served page (geographic coverage with local SEO value)
-- [ ] Contact page (HubSpot form, location info, click-to-call)
+- ✓ Homepage (front-page.php, 8-section composition) — v1.0
+- ✓ About page — v1.0
+- ✓ Services overview page — v1.0
+- ✓ Our Process page — v1.0
+- ✓ Testimonials page — v1.0
+- ✓ FAQ page (block content) — v1.0
+- ✓ Areas Served hub page — v1.0
+- ✓ Contact page (HubSpot form, maps, click-to-call) — v1.0
 
 **Custom Post Types**
-- [ ] Claim/Service Type CPT (water damage, fire damage, storm/wind, mold, smoke damage, roof damage) with individual landing pages per type
-- [ ] Single service template with structured content: description, process, common scenarios, CTA
+- ✓ vip_service CPT (6 service posts, /services/{slug}/) — v1.0
+- ✓ Single service template (description, process, outcome contrast, testimonial, CTA) — v1.0
+- ✓ vip_case_study CPT + single template (TRST-07 scope: template delivered) — v1.0
 
 **Blog**
-- [ ] Blog archive and single post templates
-- [ ] Category and tag taxonomy support
-- [ ] SEO-optimized post structure
+- ✓ Blog archive + pagination — v1.0
+- ✓ Blog single post template — v1.0
+- ✓ Category and tag taxonomy + archives — v1.0
+- ✓ Blog categories mirror service silos — v1.0
+
+**Trust & Conversion Surfaces**
+- ✓ PA license in footer and trust bar (placeholder — backfill via setup.php) — v1.0
+- ✓ Testimonials with full attribution (placeholder — backfill via CMS) — v1.0
+- ✓ Results data bar (placeholder — backfill via CMS) — v1.0
+- ✓ Team bios (placeholder — backfill via CMS) — v1.0
+- ✓ Association logos (placeholder slots — backfill via CMS) — v1.0
+- ✓ Zero-risk CTA framing + response-time signals + risk reversal — v1.0
+- ✓ Reassurance microcopy at all CTAs and forms — v1.0
+- ✓ Outcome contrast narrative + empathy-first copy — v1.0
+- ✓ Social proof adjacent to conversion points — v1.0
+- ✓ Case study template (real narratives published when firm provides content) — v1.0
 
 **HubSpot Integration**
-- [ ] HubSpot tracking code (header script installation)
-- [ ] HubSpot forms embedded via JS embed on Contact page and CTA sections
-- [ ] Lead capture forms throughout conversion points
+- ✓ HubSpot tracking code (wired, dormant until VIP_HUBSPOT_PORTAL_ID provided) — v1.0
+- ✓ HubSpot form embeds (wired, dormant until IDs provided) — v1.0
 
 **Technical Foundations**
-- [ ] Schema.org structured data (LocalBusiness, FAQPage, Review)
-- [ ] Image optimization (WebP support, lazy loading)
-- [ ] Google Analytics 4 / Tag Manager setup
-- [ ] XML sitemap and robots.txt configuration
-- [ ] WordPress security hardening baseline
-- [ ] SSL and security headers
-- [ ] Caching strategy compatible with managed hosting
-- [ ] Performance fundamentals (Core Web Vitals targets)
-- [ ] Accessibility fundamentals (WCAG 2.1 AA baseline)
+- ✓ Schema.org LocalBusiness + FAQPage (Review omitted: ineligible per Google 2023) — v1.0
+- ✓ Lazy loading (WP 5.5+ native; WebP deferred to plugin/hosting) — v1.0
+- ✓ GA4 + GTM (wired inside GTM, dormant until VIP_GTM_CONTAINER_ID provided) — v1.0
+- ✓ XML sitemap + robots.txt Sitemap: directive — v1.0
+- ✓ WordPress security hardening (xmlrpc disabled, .htaccess headers, caching) — v1.0
+- ✓ Google Fonts preconnect + wp_head cleanup (emoji, wlwmanifest, generator removed) — v1.0
+- ✓ Accessibility baseline: skip nav, :focus-visible gold ring — v1.0
+- ✓ Google Maps embed + GBP link on Contact (wired, dormant until URLs provided) — v1.0
 
-### Recommended After Launch
+### Active (v2.0 targets)
 
-- Case Studies page + Case Studies CPT (claim type, outcome, amount recovered, narrative)
-- Resources / Guides hub (downloadable content, lead magnets)
-- Testimonials CPT (structured: name, location, claim type, quote, rating)
-- Team Members CPT (structured bios, schema markup)
-- FAQ CPT (categorized, FAQ schema for rich snippets)
-- Exit-intent or scroll-triggered CTA
-- HubSpot expansion (CTAs, email workflows, chat widget, blog integration)
+- [ ] Activate integrations — client provides HubSpot portal/form IDs, GTM container ID, Maps URL, GBP URL into `inc/setup.php`
+- [ ] Backfill real content: PA license number, testimonials, results data, team photos, association logos
+- [ ] Enable HSTS in `.htaccess` (after SSL confirmed on production)
+- [ ] Add `define('DISALLOW_FILE_EDIT', true)` to `wp-config.php`
+- [ ] Submit sitemap to Google Search Console
+- [ ] WebP image conversion (requires ImageMagick/plugin at hosting layer)
+- [ ] Publish first real case study narratives (firm to provide content)
+
+### Recommended After v1.0 Launch
+
+- Testimonials CPT (when volume exceeds 10–15)
+- Team Members CPT (when team exceeds 3–4)
+- FAQ CPT with categorization (when FAQ count exceeds 20–25)
+- Resources / Guides hub (downloadable lead magnets)
+- City sub-pages under /areas-served/ for local SEO depth
+- HubSpot chat widget (only when real-time monitoring committed)
+- HubSpot email workflows for lead nurture
+- Exit-intent or scroll-triggered CTA (30 days post-launch)
+- Editorial blog content calendar
 
 ### Out of Scope
 
-- Page builders (Elementor, Divi, WPBakery) — conflicts with custom modular architecture, adds bloat
+- Page builders (Elementor, Divi, WPBakery) — conflicts with modular architecture, adds bloat
 - E-commerce / payment processing — not a transactional site
 - Client portal / document management — operational tool, not marketing
 - Multi-language support — English-only market
-- User registration / membership — no gated content at launch
+- User registration / membership — no gated content
 - Partner / referral page — low priority, future optional
 - Careers page — future if firm grows
 
 ## Context
 
-**Industry:** Public adjusting is a trust-intensive service. Policyholders hire public adjusters after property damage — often during stressful situations. The website must immediately communicate competence, legitimacy, and empathy. Competitors range from generic template sites to polished multi-location firms. The charcoal/gold editorial aesthetic deliberately differentiates from the typical navy/white insurance industry look.
+**Current codebase:** 4,524 lines PHP/CSS/JS, 101 files, WordPress child theme on GeneratePress. All major surfaces built; real content + credentials pending.
 
-**Content status:** Some copy and photography exists but not complete. Site will launch with a mix of real content and polished placeholder content, with real content backfilled post-launch via WordPress CMS.
+**Industry:** Public adjusting is trust-intensive. Site must immediately communicate competence, legitimacy, and empathy. Charcoal/gold editorial aesthetic deliberately differentiates from navy/white insurance industry look.
 
-**Claim types at launch:** Water damage, fire damage, storm/wind damage, mold damage, smoke damage, roof damage — serving both residential and commercial properties.
+**Content status:** Placeholder content throughout. Real content (license numbers, testimonials, results data, team photos, association logos) backfilled post-launch via WordPress CMS. Integration IDs provided by client when ready.
 
-**SEO strategy:** Individual service landing pages per claim type + Areas Served page + blog content targeting long-tail property damage queries. This three-pronged approach covers service intent, local intent, and informational intent.
+**SEO strategy:** Individual service landing pages + Areas Served hub + blog content targeting long-tail property damage queries.
 
-**Ongoing updates:** Most content changes happen at the CMS layer (blog posts, testimonials, FAQs) — not through code deployments. The theme architecture must support this cleanly.
+**Hosting:** Managed WordPress (WP Engine or SiteGround — TBD). Theme architecture confirmed compatible.
 
 ## Constraints
 
 - **Theme framework**: GeneratePress parent + custom child theme — lightweight, no page builder dependency
 - **CMS**: WordPress (latest stable) — content team manages via admin, not code
 - **Integration**: HubSpot free/starter tier — forms and tracking only at launch, expandable later
-- **Hosting**: Managed WordPress (WP Engine or SiteGround — TBD) — must be compatible with both
-- **Development**: Local development first, Git-managed, eventual deployment to managed host
+- **Development**: Git-managed child theme; eventual deployment to managed host
 - **Performance**: Core Web Vitals passing scores targeted
 - **Accessibility**: WCAG 2.1 AA baseline
 
@@ -120,13 +142,21 @@ Generate qualified inbound leads by establishing VIP Claim Service as a credible
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| GeneratePress + child theme over fully custom | Lightweight foundation, strong hook system, avoids reinventing responsive/accessibility basics | — Pending |
-| Charcoal + champagne gold over navy/white | Boutique differentiation from generic insurance industry aesthetic | — Pending |
-| Static testimonials at launch, CPT later | Reduces launch scope; CPT adds value only at volume | — Pending |
-| FAQ as block content, not CPT at launch | Simpler implementation; CPT upgrade path exists when FAQ volume grows | — Pending |
-| Areas Served page at launch | High SEO leverage for local service business; geographic authority from day one | — Pending |
-| HubSpot JS embed over iframe for forms | Better styling control, tracking integration, and UX | — Pending |
-| No page builder | Maintains clean codebase, avoids bloat, preserves modular architecture control | — Pending |
+| GeneratePress + child theme over fully custom | Lightweight foundation, strong hook system, avoids reinventing responsive/accessibility basics | ✓ Good — GP hook system proved predictable; priority management (generate_before_header, wp_head) worked cleanly |
+| Charcoal + champagne gold over navy/white | Boutique differentiation from generic insurance industry aesthetic | ✓ Good — visual identity is distinct and intentional |
+| GP token overrides (`--base*`, `--contrast*`, `--accent`) at `:root` | GP 3.x uses these real token names; overriding at `:root` avoids specificity battles | ✓ Good — only `!important` needed in GP nav CTA overrides |
+| `vip_service` CPT at `/services/{slug}/` with `has_archive=false` | URL structure locked before content creation — changing post-launch is painful | ✓ Good — no archive collision with Services overview page |
+| Static testimonials as block content; CPT deferred | Reduces launch scope; CPT adds value only at volume | ✓ Good — simpler implementation, CMS-editable |
+| FAQ as `the_content()`, not CPT | Simpler; CPT upgrade path when FAQ count grows | ✓ Good — editor-managed, no code changes needed to update |
+| HubSpot JS embed over iframe | Better styling control, tracking integration, UX | — Pending (IDs not yet provided; code wired) |
+| No page builder | Clean codebase, no bloat, full modular architecture control | ✓ Good — section library proved the value of this approach |
+| All integration IDs as empty string constants in `inc/setup.php` | Code wired but dormant; firm activates by filling constants | ✓ Good — clean conditional pattern, no dead code |
+| GA4 inside GTM, no separate snippet | Single GTM container manages all tags | — Pending (dormant until GTM ID provided) |
+| Review schema omitted | Google 2023 policy: first-party reviews not eligible for rich results | ✓ Good — saves maintenance burden |
+| CSP omitted from .htaccess | HubSpot/GTM/GA4/Fonts require complex allowlists; too risky without testing | — Pending (revisit with real integration IDs) |
+| WebP deferred to plugin/hosting | Theme cannot do server-side image conversion | ✓ Good — correct scope boundary |
+| HSTS commented in .htaccess | Enable only after SSL confirmed on production | — Pending |
+| `generate_do_attr()` wrappers required in all page templates | GP `.site-content` has `display:flex`; omitting wrappers renders sections as horizontal row | ✓ Good — documented in MEMORY.md for all future templates |
 
 ---
-*Last updated: 2026-02-27 after initialization*
+*Last updated: 2026-03-01 after v1.0 milestone*
