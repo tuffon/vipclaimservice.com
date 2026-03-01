@@ -94,16 +94,22 @@ get_template_part(
 		'headline'     => 'Real Results for Real Homeowners',
 		'testimonials' => array(
 			array(
-				'quote'       => 'VIP Claim Service recovered three times what the insurance company initially offered. I had no idea I was leaving so much money on the table.',
-				'attribution' => 'Sarah M., Philadelphia — Water Damage Claim',
+				'quote'      => 'VIP Claim Service recovered three times what the insurance company initially offered. I had no idea I was leaving so much money on the table.',
+				'name'       => 'Sarah M.',
+				'location'   => 'Philadelphia',
+				'claim_type' => 'Water Damage Claim',
 			),
 			array(
-				'quote'       => 'After the fire, I was overwhelmed. They handled everything with the insurer so I could focus on my family. Outstanding service.',
-				'attribution' => 'James R., Pittsburgh — Fire Damage Claim',
+				'quote'      => 'After the fire, I was overwhelmed. They handled everything with the insurer so I could focus on my family. Outstanding service.',
+				'name'       => 'James R.',
+				'location'   => 'Pittsburgh',
+				'claim_type' => 'Fire Damage Claim',
 			),
 			array(
-				'quote'       => 'I thought the insurance company\'s offer was final. VIP Claim Service showed me it wasn\'t — and got us a significantly higher settlement.',
-				'attribution' => 'Linda K., Allentown — Storm Damage Claim',
+				'quote'      => 'I thought the insurance company\'s offer was final. VIP Claim Service showed me it wasn\'t — and got us a significantly higher settlement.',
+				'name'       => 'Linda K.',
+				'location'   => 'Allentown',
+				'claim_type' => 'Storm Damage Claim',
 			),
 		),
 	)
