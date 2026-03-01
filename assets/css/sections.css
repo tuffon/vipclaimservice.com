@@ -26,6 +26,12 @@
     border: none;
 }
 
+/*
+ * WCAG AA Contrast Verification - .vip-btn--gold (verified Phase 9)
+ * At rest:  #C9A84C on #2B2B2B -> ~6.26:1 ✓ (WCAG AA requires >= 4.5:1)
+ * On hover: #B8973A on #2B2B2B -> ~5.22:1 ✓ (WCAG AA requires >= 4.5:1)
+ * Both states pass STRUCT-05 and STRUCT-06.
+ */
 .vip-btn--gold {
     background-color: var(--color-gold);
     color: var(--color-charcoal);
@@ -680,7 +686,7 @@
 
 .vip-section-heading {
     font-family: var(--font-heading);
-    font-size: var(--text-2xl);
+    font-size: var(--text-3xl);   /* 30px - 1.875x body text (16px). */
     font-weight: 700;
     color: var(--color-text-primary);
     line-height: var(--leading-snug);
