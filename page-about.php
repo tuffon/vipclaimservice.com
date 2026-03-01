@@ -91,7 +91,26 @@ get_header();
 		null,
 		array(
 			'headline' => 'Recognition & Memberships',
-			'items'    => array(),
+			'items'    => array(
+				array(
+					'type'  => 'License',
+					'title' => 'Licensed Public Adjuster',
+					'org'   => 'Commonwealth of Pennsylvania',
+					'year'  => '',
+				),
+				array(
+					'type'  => 'Membership',
+					'title' => 'Member',
+					'org'   => 'National Association of Public Insurance Adjusters (NAPIA)',
+					'year'  => '',
+				),
+				array(
+					'type'  => 'Accreditation',
+					'title' => 'Accredited Business',
+					'org'   => 'Better Business Bureau (BBB)',
+					'year'  => '',
+				),
+			),
 		)
 	);
 
