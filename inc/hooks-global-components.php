@@ -28,24 +28,6 @@ function vip_render_alert_bar() {
     <?php
 }
 
-add_action( 'generate_after_header', 'vip_render_trust_bar', 7 );
-
-function vip_render_trust_bar() {
-    ?>
-    <div class="vip-trust-bar">
-        <div class="vip-trust-bar__inner vip-container">
-            <span class="vip-trust-bar__item"><?php echo esc_html( VIP_PA_LICENSE ); ?></span>
-            <span class="vip-trust-bar__item vip-trust-bar__sep" aria-hidden="true"></span>
-            <span class="vip-trust-bar__item"><?php echo esc_html__( 'Licensed Public Adjuster', 'vip-child' ); ?></span>
-            <span class="vip-trust-bar__item vip-trust-bar__sep" aria-hidden="true"></span>
-            <span class="vip-trust-bar__item"><?php echo esc_html__( 'NAPIA Member', 'vip-child' ); ?></span>
-            <span class="vip-trust-bar__item vip-trust-bar__sep" aria-hidden="true"></span>
-            <span class="vip-trust-bar__item"><?php echo esc_html__( 'BBB Accredited', 'vip-child' ); ?></span>
-        </div>
-    </div>
-    <?php
-}
-
 add_action( 'wp_head', 'vip_render_hubspot_tracking', 5 );
 
 function vip_render_hubspot_tracking() {

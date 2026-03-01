@@ -81,19 +81,52 @@
 
 .site-header .inside-header {
     display: flex;
-    align-items: center;
+    align-items: flex-end;
     flex-wrap: nowrap;
+    gap: var(--space-10);
+    padding-top: var(--space-3);
+    padding-bottom: var(--space-3);
 }
 
 .site-header .main-navigation,
 .site-header .inside-navigation {
     width: 100%;
+    background-color: transparent;
+}
+
+.site-header .site-branding {
+    flex: 0 0 auto;
+}
+
+.site-header .site-branding .site-logo {
+    margin-right: var(--space-4);
+}
+
+.site-header .site-branding .main-title a {
+    display: inline-flex;
+    flex-direction: column;
+    line-height: 1.05;
+    font-size: 1.1rem;
+    text-transform: none;
+    color: var(--color-text-light);
+}
+
+.site-header .site-branding .main-title a .vip-brand-line {
+    display: block;
+}
+
+.site-header .main-navigation {
+    margin-left: auto;
+    position: relative;
+    padding-top: 46px;
 }
 
 .main-navigation .main-nav > ul {
     display: flex;
     align-items: center;
     flex-wrap: nowrap;
+    justify-content: flex-end;
+    gap: var(--space-2);
 }
 
 .main-navigation .main-nav > ul > li {
@@ -103,6 +136,14 @@
 .main-navigation .main-nav ul li a,
 .main-navigation .menu-toggle {
     color: var(--color-text-light);
+    background-color: transparent !important;
+}
+
+.main-navigation .main-nav > ul > li > a {
+    font-size: 0.82rem;
+    letter-spacing: 0.03em;
+    padding-left: 0.45rem;
+    padding-right: 0.45rem;
 }
 
 .home:not(.vip-header-scrolled) .main-navigation .main-nav ul li a,
@@ -115,12 +156,49 @@
     color: var(--color-text-light);
 }
 
+.main-navigation::before {
+    content: 'Schedule a Consultation';
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-family: var(--font-body);
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--color-gold-on-dark);
+}
+
+.main-navigation::after {
+    content: '\260E 818-728-0900';
+    position: absolute;
+    top: 1.2rem;
+    right: 0;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-text-light);
+}
+
 .main-navigation .sub-menu {
     background-color: var(--color-bg-dark);
 }
 
 .main-navigation .sub-menu a {
     color: var(--color-text-light) !important;
+}
+
+@media (max-width: 1024px) {
+    .site-header .inside-header {
+        align-items: center;
+    }
+
+    .site-header .main-navigation {
+        padding-top: 0;
+    }
+
+    .main-navigation::before,
+    .main-navigation::after {
+        display: none;
+    }
 }
 
 /* -- Trust Bar (GLOB-04)

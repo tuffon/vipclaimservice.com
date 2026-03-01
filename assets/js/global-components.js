@@ -26,4 +26,13 @@
         updateHeaderState();
         window.addEventListener('scroll', updateHeaderState, { passive: true });
     }
+
+    // Force two-line brand label: "VIP" + "Claim Service".
+    var brandLink = document.querySelector('.site-branding .main-title a');
+    if (brandLink) {
+        var brandText = (brandLink.textContent || '').trim().replace(/\s+/g, ' ');
+        if (/^vip claim service$/i.test(brandText)) {
+            brandLink.innerHTML = '<span class="vip-brand-line">VIP</span><span class="vip-brand-line">Claim Service</span>';
+        }
+    }
 }());
