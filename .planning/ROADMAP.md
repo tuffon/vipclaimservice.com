@@ -176,10 +176,10 @@ Plans:
 **Plans**: 4/4
 
 Plans:
-- [ ] 08-01: Google Fonts preconnect + wp_head cleanup (TECH-07)
-- [ ] 08-02: Security hardening — .htaccess headers + gzip + browser caching + xmlrpc disable (TECH-04, TECH-05, TECH-06)
-- [ ] 08-03: Accessibility — skip nav + focus-visible styles (TECH-08)
-- [ ] 08-04: Sitemap + robots.txt + pre-launch checkpoint (TECH-03, TECH-07)
+- [x] 08-01: Google Fonts preconnect + wp_head cleanup (TECH-07)
+- [x] 08-02: Security hardening — .htaccess headers + gzip + browser caching + xmlrpc disable (TECH-04, TECH-05, TECH-06)
+- [x] 08-03: Accessibility — skip nav + focus-visible styles (TECH-08)
+- [x] 08-04: Sitemap + robots.txt + pre-launch checkpoint (TECH-03, TECH-07)
 
 ---
 
@@ -200,4 +200,4 @@ Plans:
 | 5. Core Page Templates | 3/3 | Complete | 2026-02-28 |
 | 6. Trust & Conversion Implementation | 4/4 | Complete | 2026-03-01 |
 | 7. Integrations | 3/3 | Complete | 2026-03-01 |
-| 8. Technical Polish & Launch Prep | 0/4 | Planned — ready to execute | — |
+| 8. Technical Polish & Launch Prep | 4/4 | Complete | 2026-03-01 |
