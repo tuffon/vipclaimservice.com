@@ -440,6 +440,13 @@
     margin-bottom: var(--space-8);
 }
 
+.vip-section-cta-banner__response-time {
+    font-size: var(--text-sm);
+    color: var(--color-text-light-muted);
+    margin: var(--space-3) 0 0;
+    font-style: italic;
+}
+
 
 /* =============================================
    SECT-08: BLOG POSTS
